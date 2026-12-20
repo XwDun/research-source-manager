@@ -1,0 +1,7 @@
+path,title,authors,year,project,project_id,doc_type,version,doi,tags,notes
+Raman-X/raman_report_v1.md,Raman Spectroscopy Analysis Report,Li Wei; Zhang Min,2023,Raman-X,RX-2023-014,report,v1,10.5555/example.rx.2023.001,raman; spectroscopy,first version
+Raman-X/raman_report_v2.md,Raman Spectroscopy Analysis Report,Li Wei; Zhang Min,2024,Raman-X,RX-2023-014,report,v2,10.5555/example.rx.2024.002,raman; spectroscopy,revised edition
+Raman-X/raw_spectra_2024.csv,Raw Raman Spectra 2024,Li Wei,2024,Raman-X,RX-2023-014,data,v1,,raw data; spectra,532 nm excitation
+Raman-X/analysis_summary.txt,Analysis Summary and Peak Fitting,Li Wei; Chen Hao,2023,Raman-X,RX-2023-014,analysis,v1.0,10.5555/example.rx.2024.007,peak fitting; Lorentzian,catalog year intentionally conflicts with document content (2024) to demonstrate conflict handling
+Raman-X/sample_prep_protocol.md,Thin-film Sample Preparation Protocol,Zhang Min,2023,Raman-X,RX-2023-014,protocol,v1,,protocol; spin-coating,
+Raman-X/实验记录_lab notebook [最终].md,实验记录 Lab Notebook Excerpt,Chen Hao,2024,Raman-X,RX-2023-014,notebook,final,,实验记录; SRM-2244,

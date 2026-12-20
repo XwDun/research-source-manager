@@ -1,0 +1,12 @@
+$ python3 tests/self_test.py
+
+[PASS] example_fixture (39 passed, 0 failed)
+[PASS] stress_fixture (28 passed, 0 failed)
+[PASS] move_mode (4 passed, 0 failed)
+[PASS] no_case_defaults (4 passed, 0 failed)
+[PASS] v11_features (32 passed, 0 failed)
+[PASS] extractors (16 passed, 0 failed)
+
+SUMMARY: 6/6 test groups passed
+
+[exit code 0]

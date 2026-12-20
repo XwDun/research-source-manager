@@ -1,0 +1,394 @@
+{
+  "zip": {
+    "path": "research-source-manager-v1.1.0-Attempt167494.zip",
+    "bytes": 164187,
+    "sha256": "18c71d7632bbe9208ab1d39f4632e245145a0c35761ae48e4eb1517911361e70"
+  },
+  "files": [
+    {
+      "path": "汇报讲稿-7分钟.md",
+      "bytes": 10470,
+      "sha256": "bab1fdfef66f0705cb3ad4625d2c04093d144ed6b4f40c486a3de8d199fb1417"
+    },
+    {
+      "path": "慧慧-科研资料入库、版本管理与归档Skill-research-source-manager-167494.md",
+      "bytes": 31049,
+      "sha256": "8d6dd9a1475cad7dfafdb0fa4606320df6d65fca6ecab0d6283033398391146d"
+    },
+    {
+      "path": "实测材料/attempts.json",
+      "bytes": 2829,
+      "sha256": "095166c43d96678ea69a829fa1aa4a9e7c739859e08e07c96db2709f2fdac5d1"
+    },
+    {
+      "path": "实测材料/baseline_comparison.txt",
+      "bytes": 864,
+      "sha256": "ece9be51ba6a17b65d41e3815166dc24b4a9f4173c25b240724db412ab400faa"
+    },
+    {
+      "path": "实测材料/demo_run/_audit.json",
+      "bytes": 6043,
+      "sha256": "02118ab8a1f17a963e4844be2e1ab3fe97e8389df9b97a3c65e87e9d2b9e25ca"
+    },
+    {
+      "path": "实测材料/demo_run/archive/archive_manifest.json",
+      "bytes": 9096,
+      "sha256": "b34d43edd5ccf1432112577aa0c052b984464eb8cb048eae0bf4aed6851b6c5f"
+    },
+    {
+      "path": "实测材料/demo_run/archive/checksums.sha256",
+      "bytes": 2050,
+      "sha256": "aa326ffda544bb97910e927f706b6698b871e596e2e94503fce561c6677da74f"
+    },
+    {
+      "path": "实测材料/demo_run/duplicates.json",
+      "bytes": 1892,
+      "sha256": "116e4c43d3be58cdc3ae9314d0d9a66a5f323f32482560b329a714b542efabb7"
+    },
+    {
+      "path": "实测材料/demo_run/index.json",
+      "bytes": 9985,
+      "sha256": "b9456a1ccf43d5b6a0b1d8d426668aaf6a889af2c0ad5add9da3b5f5f262579f"
+    },
+    {
+      "path": "实测材料/demo_run/library_manifest.json",
+      "bytes": 19533,
+      "sha256": "7211ca7e51d4faa77ec556d641721a095639a1d4d8fc109edec498d9b87ce782"
+    },
+    {
+      "path": "实测材料/demo_run/library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+      "bytes": 500,
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a"
+    },
+    {
+      "path": "实测材料/demo_run/library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md",
+      "bytes": 411,
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f"
+    },
+    {
+      "path": "实测材料/demo_run/library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+      "bytes": 723,
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0"
+    },
+    {
+      "path": "实测材料/demo_run/library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+      "bytes": 281,
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2"
+    },
+    {
+      "path": "实测材料/demo_run/library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt",
+      "bytes": 331,
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb"
+    },
+    {
+      "path": "实测材料/demo_run/library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+      "bytes": 415,
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f"
+    },
+    {
+      "path": "实测材料/demo_run/library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "bytes": 902,
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+    },
+    {
+      "path": "实测材料/demo_run/manifest.json",
+      "bytes": 19533,
+      "sha256": "7211ca7e51d4faa77ec556d641721a095639a1d4d8fc109edec498d9b87ce782"
+    },
+    {
+      "path": "实测材料/demo_run/metadata.json",
+      "bytes": 25207,
+      "sha256": "7a9a41a0bba10d07794d217fbf857e00d5f73a3ca94c0bc3635113408b9cdce2"
+    },
+    {
+      "path": "实测材料/demo_run/operations.json",
+      "bytes": 6508,
+      "sha256": "9b60ad1a1c3d4af2c1039b2ef7c15846306ed386bd1da8b812f998e0aed51292"
+    },
+    {
+      "path": "实测材料/demo_run/operations.jsonl",
+      "bytes": 5791,
+      "sha256": "ea6596928a1d1dbb8623a40ee795698e98d2835bf10201c82ce3b8cd25a497b0"
+    },
+    {
+      "path": "实测材料/demo_run/queries.json",
+      "bytes": 22022,
+      "sha256": "5eeed0af93ddc7c7538b6702562dbfa54ca9dd06e590ea20a99bc9615bc26a38"
+    },
+    {
+      "path": "实测材料/demo_run/rebuilt_index.json",
+      "bytes": 9762,
+      "sha256": "67865aacb14d110601eb656a04eb7df0521c16d18c3499436fcc102d7076a7aa"
+    },
+    {
+      "path": "实测材料/demo_run/recovery_log.json",
+      "bytes": 1557,
+      "sha256": "e44c50ee891d34840b2316fab556534b304f29cccd35438ea87efa6813ca6847"
+    },
+    {
+      "path": "实测材料/demo_run/REPORT.md",
+      "bytes": 6971,
+      "sha256": "437acdb748327a2ba071e1884c0a00f98648b1583797585714be763785c3c6d3"
+    },
+    {
+      "path": "实测材料/demo_run/result.json",
+      "bytes": 134563,
+      "sha256": "5dfc513078a5fd8ec19eebf43261e350f839ff05863459b49135d14d2473bef5"
+    },
+    {
+      "path": "实测材料/demo_run/search_index.json",
+      "bytes": 30323,
+      "sha256": "e8494c1843645868c90ec1d0387c15495ca42c8079a5d3826c2a3589d142ed22"
+    },
+    {
+      "path": "实测材料/demo_run/TREE.txt",
+      "bytes": 564,
+      "sha256": "08b2ba830b26c237f78337568445ff0eab3ef6103d95b8ba1c36c9cf19a162c3"
+    },
+    {
+      "path": "实测材料/demo_run/versions.json",
+      "bytes": 18474,
+      "sha256": "6fefb43930067bcc470da229c5fca117af6a5d560ea491b833f97cfd0cf4e59d"
+    },
+    {
+      "path": "实测材料/selftest_result.txt",
+      "bytes": 332,
+      "sha256": "1932f0a8db46a506b39a18b7a58cbacb6a48b74f86e886fa0312376cba92749a"
+    },
+    {
+      "path": "实测材料/skill_package_manifest.json",
+      "bytes": 7101,
+      "sha256": "d072e9ab71e94a5e660a6c62e4d457aff9d1f4be9d0a370c073ac03bf59ba93b"
+    },
+    {
+      "path": "提词卡-纯口播.txt",
+      "bytes": 6541,
+      "sha256": "72d168d9373e35e002ceb23ae7cd437b788a1a7c818f9929c7987bfa2735615c"
+    },
+    {
+      "path": "现场演示/演示命令.txt",
+      "bytes": 991,
+      "sha256": "8949f26292ed1e2704b758b1b03503e95864447bdd1a7a50247dc3d1fc0ea8db"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/admin/version_notes.md",
+      "bytes": 518,
+      "sha256": "9ab1642465209a0e6db82482e5e20e3e4337b9c1e7cf2ce91dad0c8901f3385d"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/case.json",
+      "bytes": 2057,
+      "sha256": "f7c7078101bb204de9fd77239daaa1a7437f8996dc8d4481d977811adfeea930"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/EXAMPLE_OUTPUT.md",
+      "bytes": 15508,
+      "sha256": "e3b1fb1f2f055b2724cda92b5a5593d368fd3ab262633b5d3b5cb3fcc824b0c1"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/index/library_index.json",
+      "bytes": 1049,
+      "sha256": "a0374a2def20f345a35bd6264ad3861b38a2b3cceb0a3e67a5482f55f2b164dd"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/实验记录_lab notebook [最终].md",
+      "bytes": 415,
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/图注_figure captions (v1).txt",
+      "bytes": 331,
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/analysis_summary.txt",
+      "bytes": 500,
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/raman_report_v1.md",
+      "bytes": 723,
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/raman_report_v2 - Copy.md",
+      "bytes": 902,
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/raman_report_v2_copy.md",
+      "bytes": 902,
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/raman_report_v2.md",
+      "bytes": 902,
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/library/Raman-X/sample_prep_protocol.md",
+      "bytes": 411,
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/metadata/metadata_catalog.csv",
+      "bytes": 1134,
+      "sha256": "4e8e3d06fac7eebbd372bf6029217642cf5e2b040df249d54e2999118608aec0"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/README.md",
+      "bytes": 870,
+      "sha256": "807d12c9d8a3f50fd248bd7ada31e7cdedbe4bfab7ca85dce139597a01192afe"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/task.md",
+      "bytes": 1643,
+      "sha256": "f29a4e6a1982e9da1860295c2865578b7268c0a40c5ea9859a30fd2af1d005c1"
+    },
+    {
+      "path": "现场演示/weekly-skill/examples/minimal_case/trash/raw_spectra_2024_trashed.csv",
+      "bytes": 281,
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2"
+    },
+    {
+      "path": "现场演示/weekly-skill/README.md",
+      "bytes": 7086,
+      "sha256": "1c09b8ef9b58ebe9b94c6b5f08821480ccda821e6cc637adbaef2430abc725a7"
+    },
+    {
+      "path": "现场演示/weekly-skill/references/EXAMPLES.md",
+      "bytes": 5934,
+      "sha256": "2e6ee2f6177bba11d90f47d72bf83dee3b0242885fab8fa82a6795f747eae7c8"
+    },
+    {
+      "path": "现场演示/weekly-skill/references/FAILURE_PLAYBOOK.md",
+      "bytes": 7001,
+      "sha256": "e163fc264315d3737ce9bd08891a2fb93f67ecd25f3c34c947a62aa8f1d52372"
+    },
+    {
+      "path": "现场演示/weekly-skill/references/FIELD_DICTIONARY.md",
+      "bytes": 5077,
+      "sha256": "8d2461305c65df9b81caf28b9ca847f516d0bdb35b5e82310cfef952bd210b1b"
+    },
+    {
+      "path": "现场演示/weekly-skill/references/OUTPUT_SCHEMA.md",
+      "bytes": 10513,
+      "sha256": "729abc7840f6a3b7ea834cc3e41f46661e55defd0fc8f7e28e6e71e8321e5d3b"
+    },
+    {
+      "path": "现场演示/weekly-skill/references/WORKFLOW.md",
+      "bytes": 14718,
+      "sha256": "5babb3be61188898a34af88221eaa06402e28c7390a0956ad41ef8e0cd81e329"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsm.py",
+      "bytes": 15551,
+      "sha256": "6bf2a7aa67cef6626782fb7e40e3c2ac766f4a07ae4922977fe5d0f5a5623fa3"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/__init__.py",
+      "bytes": 39,
+      "sha256": "fb2c4de9f6d8fb192941e8dbfde999e8f5971638807423100706da054c4787c1"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/analyze.py",
+      "bytes": 67969,
+      "sha256": "c23336c45fb543f920d58fbe7328c54d08c4715776be2b9e10b7ccddc06495b4"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/archive.py",
+      "bytes": 8432,
+      "sha256": "f85f4d93d1e48a2087482be389b2a672adffef6e5d001e29808748b064f56e94"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/contract.py",
+      "bytes": 20250,
+      "sha256": "120dd28f08c5d3831cb93d915fcf3cd105010f5c04b72e20997c0ac3d255af71"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/extract.py",
+      "bytes": 40916,
+      "sha256": "228e409aadb2c08a0af11a6d0112ab8cdbb2619a29049c700738890f777c9d8f"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/inventory.py",
+      "bytes": 12174,
+      "sha256": "d0add6f645a9a6fbb78f5a3b55c7ce67d41c2736476901cffe1ddb04cc47ebc7"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/organize.py",
+      "bytes": 23975,
+      "sha256": "239dd6a06e9f254c3f490af1042720364d988c00908816a18965722443645674"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/pipeline.py",
+      "bytes": 72274,
+      "sha256": "22cf416bd441ccb913bdbcc606f0f5ce7226e891f1322b66db76589fa7c9f0b3"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/recover.py",
+      "bytes": 21039,
+      "sha256": "3cc49b042f0b55c9a71bb354ca1ef82a75c1ae82f6b39b79cfdda5f3b9db6f8f"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/search.py",
+      "bytes": 62614,
+      "sha256": "8de465c4fa79c5a49524e8d18a86bb9bbd1e69f59199111f8903245a30447200"
+    },
+    {
+      "path": "现场演示/weekly-skill/scripts/rsmlib/util.py",
+      "bytes": 11482,
+      "sha256": "c2d1a3f5e1005f98c5fb9d554bef0b7eb4523d2d8b1f223b0c387f2642e4796b"
+    },
+    {
+      "path": "现场演示/weekly-skill/SKILL.md",
+      "bytes": 19494,
+      "sha256": "f478e79c65b380c281bade8a14cfaef540c38bb7883245b67c633006f27ff0c4"
+    },
+    {
+      "path": "现场演示/weekly-skill/SUBMISSION.md",
+      "bytes": 16005,
+      "sha256": "7c6bf8ac57eb9129323b14c40395b52a531fe6e58364b0153a90d51ca808129d"
+    },
+    {
+      "path": "现场演示/weekly-skill/templates/config.default.json",
+      "bytes": 1214,
+      "sha256": "1e36adb4e06190169a407c0841d3d8c04feff06c03eae1bc62ab103c4febf563"
+    },
+    {
+      "path": "现场演示/weekly-skill/templates/field_dictionary.json",
+      "bytes": 5154,
+      "sha256": "81d7ab26ed4027041efe13fb2189d536a8b7e42ee03f31e2842e2b7e744533b2"
+    },
+    {
+      "path": "现场演示/weekly-skill/templates/version_note_patterns.json",
+      "bytes": 2570,
+      "sha256": "c13871d60f7f629cb07772936129e0306df6a05045dd20048af4c3296c132f4d"
+    },
+    {
+      "path": "现场演示/weekly-skill/tests/baseline_naive.py",
+      "bytes": 18210,
+      "sha256": "17ee92fb812b8671a545fc5c9930ebe0ecf639d6772a539f5572eff50149335b"
+    },
+    {
+      "path": "现场演示/weekly-skill/tests/self_test.py",
+      "bytes": 40879,
+      "sha256": "06d2b6c1b604b3f6ae7bd64e47141b678d156b0981137fe84838dc61dd7b9fd8"
+    },
+    {
+      "path": "作品提交说明.md",
+      "bytes": 31049,
+      "sha256": "8d6dd9a1475cad7dfafdb0fa4606320df6d65fca6ecab0d6283033398391146d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5585,
+      "sha256": "71bd7a0b647d0f5519fb5c96b26e4b26046b9e1caffd6d548f0df8157c37cc94"
+    },
+    {
+      "path": "research-source-manager-v1.1.0-Attempt167494.zip",
+      "bytes": 164187,
+      "sha256": "18c71d7632bbe9208ab1d39f4632e245145a0c35761ae48e4eb1517911361e70"
+    }
+  ]
+}

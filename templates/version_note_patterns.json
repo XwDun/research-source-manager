@@ -1,0 +1,27 @@
+{
+  "_comment": "Patterns used by rsmlib/analyze.py to read administrative/version notes. Documented here for auditing and extension; the code compiles the same expressions.",
+  "supersedes_forward": "(supersedes?|replaces?|obsoletes?|takes?\\s+over|取代了?|替代了?|替换了?|覆盖了?|废止了?)",
+  "supersedes_backward": "(superseded\\s+by|replaced\\s+by|obsoleted\\s+by|被.{0,24}取代|由.{0,24}替代|已由.{0,24}替代|让位于)",
+  "alias": "(a\\.?k\\.?a\\.?|also\\s+known\\s+as|alias(?:es)?\\s+of|same\\s+as|identical\\s+to|duplicate\\s+of|copy\\s+of|is\\s+a\\s+copy|别名|又名|同一份|是.{0,8}副本|完全一致|重复文件|内容相同)",
+  "latest": "(\\blatest\\b|\\bcurrent\\b|\\bfinal\\b|\\bauthoritative\\b|\\bmaster\\b|\\bdefinitive\\b|最新|当前版本|最终版|定稿|正式版|以此为准|应采用)",
+  "obsolete": "(\\bobsolete\\b|\\bdeprecated\\b|\\boutdated\\b|do\\s+not\\s+use|do\\s+not\\s+cite|\\bsuperseded\\b|作废|已过时|勿用|不要使用|停用|已废止|旧版本)",
+  "version_token_in_note": "(?:version|ver\\.?|v)\\s*(\\d+(?:\\.\\d+)*)|版本\\s*[:：]?\\s*(\\d+(?:\\.\\d+)*)|第\\s*(\\d+(?:\\.\\d+)*)\\s*版",
+  "filename_version": "(?:^|[_\\-\\s.（(])(?:v|ver|version|rev|r)(\\d+(?:\\.\\d+)*)(?=$|[_\\-\\s.）)])",
+  "filename_copy_marker": "(?:^|[\\s_\\-（(])(copy|副本|拷贝|备份|backup|bak|\\(\\d+\\)|（\\d+）)(?:$|[\\s_\\-）)])",
+  "filename_status": {"final": "(final|定稿|终稿|正式版|finalized)", "draft": "(draft|草稿|初稿)", "revised": "(revised|revision|修订|修改稿)", "old": "(old|旧版|旧|legacy)"},
+  "note_examples": [
+    "report_v2.md supersedes report_v1.md.",
+    "report_v2.md is the latest version and should be cited.",
+    "report_v1.md is obsolete and must not be cited.",
+    "report_v2_copy.md is an exact duplicate of report_v2.md.",
+    "报告_v2.md 取代了 报告_v1.md。",
+    "报告_v10.md 是最新版，应以此为准。",
+    "报告_v2 (副本).md 与 报告_v2.md 内容相同，是重复副本。"
+  ],
+  "parsing_rules": [
+    "Notes are read line by line, split into clauses, and only lines containing a relation keyword are considered.",
+    "A clause with two document references plus a supersedes/alias keyword creates a relation; with one reference plus latest/obsolete keyword it sets a flag.",
+    "References are matched against basenames, relative paths, stems, version-stripped stems, doc_ids and titles, longest alias first.",
+    "Every relation/flag stores the source file, line number and quoted text as evidence."
+  ]
+}

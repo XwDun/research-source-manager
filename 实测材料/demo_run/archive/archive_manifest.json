@@ -1,0 +1,216 @@
+{
+  "schema_version": "rsm-archive/1.0",
+  "case_id": "example-9doc-library-001",
+  "created_at": "2026-12-17T04:42:07Z",
+  "archive_file": "research_archive_example-9doc-library-001.zip",
+  "archive_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\archive\\research_archive_example-9doc-library-001.zip",
+  "archive_sha256": "68d58eed3cff0faf4e019cfc217df906eeda6b3c07e7faab9f94bdd7566b5fdb",
+  "archive_bytes": 47146,
+  "retention": "5 years after project close (example)",
+  "access_scope": "internal team (example)",
+  "entry_count": 21,
+  "total_uncompressed_bytes": 308522,
+  "entries": [
+    {
+      "arcname": "duplicates.json",
+      "sha256": "116e4c43d3be58cdc3ae9314d0d9a66a5f323f32482560b329a714b542efabb7",
+      "size": 1892,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "index.json",
+      "sha256": "b9456a1ccf43d5b6a0b1d8d426668aaf6a889af2c0ad5add9da3b5f5f262579f",
+      "size": 9985,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "size": 500,
+      "mtime": "2026-12-14T16:45:31Z",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md",
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "size": 411,
+      "mtime": "2026-12-14T16:45:31Z",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "size": 723,
+      "mtime": "2026-12-14T16:45:31Z",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "size": 281,
+      "mtime": "2026-12-14T16:45:31Z",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt",
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "size": 331,
+      "mtime": "2026-12-14T16:45:31Z",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "size": 415,
+      "mtime": "2026-12-14T16:45:31Z",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "size": 902,
+      "mtime": "2026-12-14T16:45:31Z",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "library_manifest.json",
+      "sha256": "7211ca7e51d4faa77ec556d641721a095639a1d4d8fc109edec498d9b87ce782",
+      "size": 19533,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "manifest.json",
+      "sha256": "7211ca7e51d4faa77ec556d641721a095639a1d4d8fc109edec498d9b87ce782",
+      "size": 19533,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "metadata.json",
+      "sha256": "7a9a41a0bba10d07794d217fbf857e00d5f73a3ca94c0bc3635113408b9cdce2",
+      "size": 25207,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "operations.json",
+      "sha256": "791fa0791749508459c672079ace55972ba21016720819d3f94dbe310368439c",
+      "size": 6154,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "queries.json",
+      "sha256": "5eeed0af93ddc7c7538b6702562dbfa54ca9dd06e590ea20a99bc9615bc26a38",
+      "size": 22022,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "rebuilt_index.json",
+      "sha256": "67865aacb14d110601eb656a04eb7df0521c16d18c3499436fcc102d7076a7aa",
+      "size": 9762,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "recovery_log.json",
+      "sha256": "e44c50ee891d34840b2316fab556534b304f29cccd35438ea87efa6813ca6847",
+      "size": 1557,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "REPORT.md",
+      "sha256": "1dce3023385322caac5b3138e591e6337976b439f2a68b4c96ad1e306a774d18",
+      "size": 6864,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "result.json",
+      "sha256": "7cfd2aa94f06e8513389a795305190f21431097b5f67734db48a42473c2dbe38",
+      "size": 133089,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "search_index.json",
+      "sha256": "e8494c1843645868c90ec1d0387c15495ca42c8079a5d3826c2a3589d142ed22",
+      "size": 30323,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "TREE.txt",
+      "sha256": "08b2ba830b26c237f78337568445ff0eab3ef6103d95b8ba1c36c9cf19a162c3",
+      "size": 564,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    },
+    {
+      "arcname": "versions.json",
+      "sha256": "6fefb43930067bcc470da229c5fca117af6a5d560ea491b833f97cfd0cf4e59d",
+      "size": 18474,
+      "mtime": "2026-12-17T04:42:07Z",
+      "source": null,
+      "retention": "5 years after project close (example)",
+      "access_scope": "internal team (example)"
+    }
+  ],
+  "checksums_file": "checksums.sha256",
+  "checksum_algorithm": "sha256",
+  "format": "zip (deflate, deterministic order, UTC mtimes)",
+  "verification": {
+    "verified": true,
+    "method": "sha256_rehash_of_zip_members",
+    "checked_at": "2026-12-17T04:42:07Z",
+    "entries_checked": 21,
+    "mismatches": [],
+    "errors": []
+  },
+  "result_json_note": "result.json inside the archive is a snapshot taken before archive_sha256 was appended to the final result.json (a file cannot contain its own archive hash)."
+}

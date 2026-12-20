@@ -1,0 +1,3408 @@
+{
+  "case_id": "example-9doc-library-001",
+  "schema_version": "rsm-result/1.0",
+  "skill": {
+    "name": "research-source-manager",
+    "version": "1.1.0"
+  },
+  "generated_at": "2026-12-17T04:42:07Z",
+  "status": "partial",
+  "status_detail": "PARTIAL: 1 error(s): index_entry_missing | 2 unresolved missing index entries",
+  "inputs": {
+    "roots": [
+      "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin",
+      "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\index",
+      "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\metadata",
+      "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash"
+    ],
+    "file_count": 12,
+    "total_bytes": 8068,
+    "by_media": {
+      "markdown": 7,
+      "json": 1,
+      "text": 2,
+      "csv": 2
+    },
+    "by_role": {
+      "note": 1,
+      "document": 10,
+      "recovery_candidate": 1
+    },
+    "empty_dirs": [
+      "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\empty_old_folder"
+    ]
+  },
+  "library": {
+    "root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library",
+    "template": "{project}/{year}/{doc_type}",
+    "filename_template": "{safe_stem}{version_suffix}{ext}",
+    "tree": [
+      "library/",
+      "`-- Raman-X/",
+      "    |-- 2023/",
+      "    |   |-- analysis/",
+      "    |   |   `-- Analysis Summary and Peak Fitting.txt",
+      "    |   |-- protocol/",
+      "    |   |   `-- Thin-film Sample Preparation Protocol.md",
+      "    |   `-- report/",
+      "    |       `-- Raman Spectroscopy Analysis Report.md",
+      "    `-- 2024/",
+      "        |-- data/",
+      "        |   `-- Raw Raman Spectra 2024.csv",
+      "        |-- figure/",
+      "        |   `-- Figure Captions for Raman-X Report.txt",
+      "        |-- notebook/",
+      "        |   `-- 实验记录 Lab Notebook Excerpt.md",
+      "        `-- report/",
+      "            `-- Raman Spectroscopy Analysis Report.md"
+    ],
+    "tree_text": "library/\n`-- Raman-X/\n    |-- 2023/\n    |   |-- analysis/\n    |   |   `-- Analysis Summary and Peak Fitting.txt\n    |   |-- protocol/\n    |   |   `-- Thin-film Sample Preparation Protocol.md\n    |   `-- report/\n    |       `-- Raman Spectroscopy Analysis Report.md\n    `-- 2024/\n        |-- data/\n        |   `-- Raw Raman Spectra 2024.csv\n        |-- figure/\n        |   `-- Figure Captions for Raman-X Report.txt\n        |-- notebook/\n        |   `-- 实验记录 Lab Notebook Excerpt.md\n        `-- report/\n            `-- Raman Spectroscopy Analysis Report.md\n",
+    "file_count": 7,
+    "total_bytes": 3563
+  },
+  "manifest": [
+    {
+      "file_id": "f001",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+      "source_rel_path": "version_notes.md",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin",
+      "name": "version_notes.md",
+      "sha256": "9ab1642465209a0e6db82482e5e20e3e4337b9c1e7cf2ce91dad0c8901f3385d",
+      "hash_verified": true,
+      "size": 518,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "markdown",
+      "role": "note",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": null,
+      "version_label": null,
+      "is_latest": null,
+      "disposition": "supporting",
+      "organized_path": null,
+      "organized_rel_path": null,
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "administrative / version note used as evidence",
+      "metadata": {
+        "title": "Administrative version notes (synthetic example)",
+        "language": "en"
+      }
+    },
+    {
+      "file_id": "f002",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\index\\library_index.json",
+      "source_rel_path": "library_index.json",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\index",
+      "name": "library_index.json",
+      "sha256": "a0374a2def20f345a35bd6264ad3861b38a2b3cceb0a3e67a5482f55f2b164dd",
+      "hash_verified": true,
+      "size": 1049,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "json",
+      "role": "index",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": null,
+      "version_label": null,
+      "is_latest": null,
+      "disposition": "supporting",
+      "organized_path": null,
+      "organized_rel_path": null,
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "index file used for index rebuild",
+      "metadata": {
+        "title": "\"library_version\": \"draft-index-v0 (intentionally incomplete)\",",
+        "language": "en"
+      }
+    },
+    {
+      "file_id": "f003",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+      "source_rel_path": "Raman-X/analysis_summary.txt",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "analysis_summary.txt",
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "hash_verified": true,
+      "size": 500,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "text",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": "RX-AN-002",
+      "version_label": "v1.0",
+      "is_latest": true,
+      "disposition": "placed",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+      "organized_rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "copied to library and sha256 verified",
+      "metadata": {
+        "title": "Analysis Summary and Peak Fitting",
+        "authors": [
+          "Li Wei",
+          "Chen Hao"
+        ],
+        "year": 2023,
+        "doi": "10.5555/example.rx.2024.007",
+        "project_id": "RX-2023-014",
+        "project": "Raman-X",
+        "tags": [
+          "peak fitting",
+          "Lorentzian",
+          "calibration",
+          "SRM-2244"
+        ],
+        "version_label": "v1.0",
+        "doc_type": "analysis",
+        "doc_id": "RX-AN-002",
+        "language": "en",
+        "abstract": "Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration standard SRM-2244 was used as a reference for the 520 cm-1 peak. Residuals are below 2% for all fitted peaks.",
+        "notes": "catalog year intentionally conflicts with document content (2024) to demonstrate conflict handling"
+      }
+    },
+    {
+      "file_id": "f004",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+      "source_rel_path": "Raman-X/raman_report_v1.md",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "raman_report_v1.md",
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "hash_verified": true,
+      "size": 723,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": "raman_report",
+      "version_label": "v1",
+      "is_latest": false,
+      "disposition": "placed",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\report\\Raman Spectroscopy Analysis Report.md",
+      "organized_rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "copied to library and sha256 verified",
+      "metadata": {
+        "version_label": "v1",
+        "doc_type": "report",
+        "title": "Raman Spectroscopy Analysis Report",
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ],
+        "year": 2023,
+        "date": "2023-11-20",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "tags": [
+          "raman",
+          "spectroscopy",
+          "thin-film"
+        ],
+        "doi": "10.5555/example.rx.2023.001",
+        "language": "en",
+        "notes": "first version",
+        "status": "obsolete",
+        "is_latest": false
+      }
+    },
+    {
+      "file_id": "f005",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+      "source_rel_path": "Raman-X/raman_report_v2 - Copy.md",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "raman_report_v2 - Copy.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "hash_verified": true,
+      "size": 902,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [
+        "copy_marker"
+      ],
+      "doc_id": "raman_report",
+      "version_label": "v2",
+      "is_latest": true,
+      "disposition": "duplicate_alias",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+      "organized_rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "duplicate_of": {
+        "content_id": "c-7c35e2ce0de1",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "canonical_source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md"
+      },
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "identical sha256 to canonical copy; alias recorded, not duplicated in library",
+      "metadata": {
+        "version_label": "v2",
+        "copy_marker": true,
+        "doc_type": "report",
+        "title": "Raman Spectroscopy Analysis Report",
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ],
+        "year": 2024,
+        "date": "2024-05-12",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "tags": [
+          "raman",
+          "spectroscopy",
+          "thin-film"
+        ],
+        "doi": "10.5555/example.rx.2024.002",
+        "language": "en",
+        "version_number": 2.0
+      }
+    },
+    {
+      "file_id": "f006",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "source_rel_path": "Raman-X/raman_report_v2.md",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "raman_report_v2.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "hash_verified": true,
+      "size": 902,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": "raman_report",
+      "version_label": "v2",
+      "is_latest": true,
+      "disposition": "placed",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+      "organized_rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "copied to library and sha256 verified",
+      "metadata": {
+        "version_label": "v2",
+        "doc_type": "report",
+        "title": "Raman Spectroscopy Analysis Report",
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ],
+        "year": 2024,
+        "date": "2024-05-12",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "tags": [
+          "raman",
+          "spectroscopy",
+          "thin-film"
+        ],
+        "doi": "10.5555/example.rx.2024.002",
+        "language": "en",
+        "notes": "revised edition",
+        "version_number": 2.0,
+        "is_latest": true
+      }
+    },
+    {
+      "file_id": "f007",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md",
+      "source_rel_path": "Raman-X/raman_report_v2_copy.md",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "raman_report_v2_copy.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "hash_verified": true,
+      "size": 902,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [
+        "copy_marker"
+      ],
+      "doc_id": "raman_report",
+      "version_label": "v2",
+      "is_latest": true,
+      "disposition": "duplicate_alias",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+      "organized_rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "duplicate_of": {
+        "content_id": "c-7c35e2ce0de1",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "canonical_source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md"
+      },
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "identical sha256 to canonical copy; alias recorded, not duplicated in library",
+      "metadata": {
+        "version_label": "v2",
+        "copy_marker": true,
+        "doc_type": "report",
+        "title": "Raman Spectroscopy Analysis Report",
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ],
+        "year": 2024,
+        "date": "2024-05-12",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "tags": [
+          "raman",
+          "spectroscopy",
+          "thin-film"
+        ],
+        "doi": "10.5555/example.rx.2024.002",
+        "language": "en",
+        "version_number": 2.0
+      }
+    },
+    {
+      "file_id": "f008",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+      "source_rel_path": "Raman-X/sample_prep_protocol.md",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "sample_prep_protocol.md",
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "hash_verified": true,
+      "size": 411,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": "sample_prep_protocol",
+      "version_label": "v1",
+      "is_latest": true,
+      "disposition": "placed",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+      "organized_rel_path": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md",
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "copied to library and sha256 verified",
+      "metadata": {
+        "doc_type": "protocol",
+        "title": "Thin-film Sample Preparation Protocol",
+        "authors": [
+          "Zhang Min"
+        ],
+        "year": 2023,
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "version_label": "v1",
+        "tags": [
+          "protocol",
+          "spin-coating"
+        ],
+        "language": "en",
+        "is_latest": true
+      }
+    },
+    {
+      "file_id": "f009",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+      "source_rel_path": "Raman-X/图注_figure captions (v1).txt",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "图注_figure captions (v1).txt",
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "hash_verified": true,
+      "size": 331,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "text",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": "图注_figurecaptions",
+      "version_label": "v1",
+      "is_latest": true,
+      "disposition": "placed",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+      "organized_rel_path": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt",
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "copied to library and sha256 verified",
+      "metadata": {
+        "version_label": "v1",
+        "title": "Figure Captions for Raman-X Report",
+        "authors": [
+          "Li Wei"
+        ],
+        "year": 2024,
+        "project_id": "RX-2023-014",
+        "project": "Raman-X",
+        "doc_type": "figure",
+        "language": "en"
+      }
+    },
+    {
+      "file_id": "f010",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+      "source_rel_path": "Raman-X/实验记录_lab notebook [最终].md",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+      "name": "实验记录_lab notebook [最终].md",
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "hash_verified": true,
+      "size": 415,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": "实验记录_labnotebook最终",
+      "version_label": "final",
+      "is_latest": true,
+      "disposition": "placed",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+      "organized_rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "copied to library and sha256 verified",
+      "metadata": {
+        "title": "实验记录 Lab Notebook Excerpt",
+        "authors": [
+          "Chen Hao"
+        ],
+        "year": 2024,
+        "project_id": "RX-2023-014",
+        "project": "Raman-X",
+        "tags": [
+          "实验记录",
+          "SRM-2244",
+          "拉曼"
+        ],
+        "version_label": "final",
+        "doc_type": "notebook",
+        "language": "en"
+      }
+    },
+    {
+      "file_id": "f011",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\metadata\\metadata_catalog.csv",
+      "source_rel_path": "metadata_catalog.csv",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\metadata",
+      "name": "metadata_catalog.csv",
+      "sha256": "4e8e3d06fac7eebbd372bf6029217642cf5e2b040df249d54e2999118608aec0",
+      "hash_verified": true,
+      "size": 1134,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "csv",
+      "role": "catalog",
+      "zone": "main",
+      "anomalies": [],
+      "doc_id": null,
+      "version_label": null,
+      "is_latest": null,
+      "disposition": "supporting",
+      "organized_path": null,
+      "organized_rel_path": null,
+      "duplicate_of": null,
+      "recovered_from": null,
+      "quarantine_path": null,
+      "reason": "metadata catalog used as metadata source",
+      "metadata": null
+    },
+    {
+      "file_id": "f012",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "source_rel_path": "raw_spectra_2024_trashed.csv",
+      "source_root": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash",
+      "name": "raw_spectra_2024_trashed.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "hash_verified": true,
+      "size": 281,
+      "mtime": "2026-12-14T16:45:31Z",
+      "mode": "0o666",
+      "is_symlink": false,
+      "readable": true,
+      "media_type": "csv",
+      "role": "recovery_candidate",
+      "zone": "recovery",
+      "anomalies": [],
+      "doc_id": "raw_spectra_2024_trashed",
+      "version_label": "v1",
+      "is_latest": true,
+      "disposition": "restored",
+      "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+      "organized_rel_path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+      "duplicate_of": null,
+      "recovered_from": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "quarantine_path": null,
+      "reason": "recovered from recovery zone and placed after hash verification",
+      "metadata": {
+        "year_from_filename": 2024,
+        "year": 2024,
+        "language": "en",
+        "title": "Raw Raman Spectra 2024",
+        "authors": [
+          "Li Wei"
+        ],
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "doc_type": "data",
+        "version_label": "v1",
+        "tags": [
+          "raw data",
+          "spectra"
+        ],
+        "notes": "532 nm excitation"
+      }
+    }
+  ],
+  "files": [
+    {
+      "content_id": "c-b12f4ca9a602",
+      "doc_id": "RX-AN-002",
+      "rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+      "filename": "Analysis Summary and Peak Fitting.txt",
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "size": 500,
+      "media_type": "text",
+      "version_label": "v1.0",
+      "is_latest": true,
+      "source_file_id": "f003",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+      "alias_source_paths": [],
+      "recovered_from": null,
+      "copy_verified": true
+    },
+    {
+      "content_id": "c-8c266329d297",
+      "doc_id": "raman_report",
+      "rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\report\\Raman Spectroscopy Analysis Report.md",
+      "filename": "Raman Spectroscopy Analysis Report.md",
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "size": 723,
+      "media_type": "markdown",
+      "version_label": "v1",
+      "is_latest": false,
+      "source_file_id": "f004",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+      "alias_source_paths": [],
+      "recovered_from": null,
+      "copy_verified": true
+    },
+    {
+      "content_id": "c-7c35e2ce0de1",
+      "doc_id": "raman_report",
+      "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+      "filename": "Raman Spectroscopy Analysis Report.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "size": 902,
+      "media_type": "markdown",
+      "version_label": "v2",
+      "is_latest": true,
+      "source_file_id": "f006",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "alias_source_paths": [
+        "Raman-X/raman_report_v2 - Copy.md",
+        "Raman-X/raman_report_v2_copy.md"
+      ],
+      "recovered_from": null,
+      "copy_verified": true
+    },
+    {
+      "content_id": "c-99e75072a4b9",
+      "doc_id": "sample_prep_protocol",
+      "rel_path": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+      "filename": "Thin-film Sample Preparation Protocol.md",
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "size": 411,
+      "media_type": "markdown",
+      "version_label": "v1",
+      "is_latest": true,
+      "source_file_id": "f008",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+      "alias_source_paths": [],
+      "recovered_from": null,
+      "copy_verified": true
+    },
+    {
+      "content_id": "c-6c833e061852",
+      "doc_id": "图注_figurecaptions",
+      "rel_path": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+      "filename": "Figure Captions for Raman-X Report.txt",
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "size": 331,
+      "media_type": "text",
+      "version_label": "v1",
+      "is_latest": true,
+      "source_file_id": "f009",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+      "alias_source_paths": [],
+      "recovered_from": null,
+      "copy_verified": true
+    },
+    {
+      "content_id": "c-68ca85a6ba80",
+      "doc_id": "实验记录_labnotebook最终",
+      "rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+      "filename": "实验记录 Lab Notebook Excerpt.md",
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "size": 415,
+      "media_type": "markdown",
+      "version_label": "final",
+      "is_latest": true,
+      "source_file_id": "f010",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+      "alias_source_paths": [],
+      "recovered_from": null,
+      "copy_verified": true
+    },
+    {
+      "content_id": "c-0e3807924864",
+      "doc_id": "raw_spectra_2024_trashed",
+      "rel_path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+      "filename": "Raw Raman Spectra 2024.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "size": 281,
+      "media_type": "csv",
+      "version_label": "v1",
+      "is_latest": true,
+      "source_file_id": "f012",
+      "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "alias_source_paths": [],
+      "recovered_from": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "copy_verified": true
+    }
+  ],
+  "metadata": [
+    {
+      "doc_id": "RX-AN-002",
+      "title": "Analysis Summary and Peak Fitting",
+      "display_name": "analysis_summary",
+      "fields": {
+        "abstract": "Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration standard SRM-2244 was used as a reference for the 520 cm-1 peak. Residuals are below 2% for all fitted peaks.",
+        "authors": [
+          "Li Wei",
+          "Chen Hao"
+        ],
+        "doc_id": "RX-AN-002",
+        "doc_type": "analysis",
+        "doi": "10.5555/example.rx.2024.007",
+        "is_latest": true,
+        "language": "en",
+        "notes": "catalog year intentionally conflicts with document content (2024) to demonstrate conflict handling",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "status": "active",
+        "tags": [
+          "peak fitting",
+          "Lorentzian",
+          "calibration",
+          "SRM-2244"
+        ],
+        "title": "Analysis Summary and Peak Fitting",
+        "version_label": "v1.0",
+        "year": 2023
+      },
+      "provenance": {
+        "abstract": {
+          "source": "analysis_summary.txt",
+          "locator": "line 12",
+          "method": "section:abstract",
+          "confidence": "medium"
+        },
+        "authors": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "doc_id": {
+          "source": "analysis_summary.txt",
+          "locator": "line 7",
+          "method": "line_regex:doc_id",
+          "confidence": "high"
+        },
+        "doc_type": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "doi": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "is_latest": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "language": {
+          "source": "analysis_summary.txt",
+          "locator": "char 0-4000",
+          "method": "language_heuristic",
+          "confidence": "medium"
+        },
+        "notes": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project_id": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "status": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "tags": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "merged_tags:catalog",
+          "confidence": "high"
+        },
+        "title": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "version_label": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "year": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 4 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        }
+      },
+      "conflicts": [
+        {
+          "field": "year",
+          "chosen": 2023,
+          "candidates": [
+            {
+              "value": 2024,
+              "source": "analysis_summary.txt",
+              "locator": "line 3",
+              "method": "line_regex:year",
+              "confidence": "high",
+              "priority": 0
+            },
+            {
+              "value": 2023,
+              "source": "metadata_catalog.csv",
+              "locator": "row 4 (metadata_catalog.csv)",
+              "method": "catalog",
+              "confidence": "high",
+              "priority": 40
+            }
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "content_id": "c-b12f4ca9a602",
+          "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+          "version_label": "v1.0",
+          "is_latest": true,
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+          "rel_path": "Raman-X/analysis_summary.txt"
+        }
+      ],
+      "version_count": 1,
+      "latest_content_id": "c-b12f4ca9a602",
+      "latest_sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "files": [
+        {
+          "file_id": "f003",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+          "rel_path": "Raman-X/analysis_summary.txt",
+          "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a"
+        }
+      ]
+    },
+    {
+      "doc_id": "raman_report",
+      "title": "Raman Spectroscopy Analysis Report",
+      "display_name": "raman_report_v2",
+      "fields": {
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ],
+        "date": "2024-05-12",
+        "doc_type": "report",
+        "doi": "10.5555/example.rx.2024.002",
+        "is_latest": true,
+        "language": "en",
+        "notes": "revised edition",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "status": "active",
+        "tags": [
+          "raman",
+          "spectroscopy",
+          "thin-film"
+        ],
+        "title": "Raman Spectroscopy Analysis Report",
+        "version_label": "v2",
+        "version_number": 2.0,
+        "year": 2024
+      },
+      "provenance": {
+        "authors": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "date": {
+          "source": "raman_report_v2.md",
+          "locator": "front_matter.date",
+          "method": "front_matter",
+          "confidence": "high"
+        },
+        "doc_type": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "doi": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "is_latest": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "language": {
+          "source": "raman_report_v2.md",
+          "locator": "char 0-4000",
+          "method": "language_heuristic",
+          "confidence": "medium"
+        },
+        "notes": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project_id": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "status": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "tags": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "merged_tags:catalog",
+          "confidence": "high"
+        },
+        "title": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "version_label": {
+          "source": "version_notes.md",
+          "locator": "line 3 (version_notes.md)",
+          "method": "admin_note",
+          "confidence": "high"
+        },
+        "version_number": {
+          "source": "version_notes.md",
+          "locator": "line 3 (version_notes.md)",
+          "method": "admin_note",
+          "confidence": "high"
+        },
+        "year": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        }
+      },
+      "conflicts": [],
+      "instances": [
+        {
+          "content_id": "c-8c266329d297",
+          "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+          "version_label": "v1",
+          "is_latest": false,
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+          "rel_path": "Raman-X/raman_report_v1.md"
+        },
+        {
+          "content_id": "c-7c35e2ce0de1",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "version_label": "v2",
+          "is_latest": true,
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "Raman-X/raman_report_v2.md"
+        }
+      ],
+      "version_count": 2,
+      "latest_content_id": "c-7c35e2ce0de1",
+      "latest_sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "files": [
+        {
+          "file_id": "f004",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+          "rel_path": "Raman-X/raman_report_v1.md",
+          "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0"
+        },
+        {
+          "file_id": "f005",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+          "rel_path": "Raman-X/raman_report_v2 - Copy.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+        },
+        {
+          "file_id": "f006",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "Raman-X/raman_report_v2.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+        },
+        {
+          "file_id": "f007",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md",
+          "rel_path": "Raman-X/raman_report_v2_copy.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+        }
+      ]
+    },
+    {
+      "doc_id": "sample_prep_protocol",
+      "title": "Thin-film Sample Preparation Protocol",
+      "display_name": "sample_prep_protocol",
+      "fields": {
+        "authors": [
+          "Zhang Min"
+        ],
+        "doc_type": "protocol",
+        "is_latest": true,
+        "language": "en",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "status": "active",
+        "tags": [
+          "protocol",
+          "spin-coating"
+        ],
+        "title": "Thin-film Sample Preparation Protocol",
+        "version_label": "v1",
+        "year": 2023
+      },
+      "provenance": {
+        "authors": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "doc_type": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "is_latest": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "language": {
+          "source": "sample_prep_protocol.md",
+          "locator": "char 0-4000",
+          "method": "language_heuristic",
+          "confidence": "medium"
+        },
+        "project": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project_id": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "status": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "tags": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "merged_tags:catalog",
+          "confidence": "high"
+        },
+        "title": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "version_label": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "year": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 5 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        }
+      },
+      "conflicts": [],
+      "instances": [
+        {
+          "content_id": "c-99e75072a4b9",
+          "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+          "version_label": "v1",
+          "is_latest": true,
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+          "rel_path": "Raman-X/sample_prep_protocol.md"
+        }
+      ],
+      "version_count": 1,
+      "latest_content_id": "c-99e75072a4b9",
+      "latest_sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "files": [
+        {
+          "file_id": "f008",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+          "rel_path": "Raman-X/sample_prep_protocol.md",
+          "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f"
+        }
+      ]
+    },
+    {
+      "doc_id": "图注_figurecaptions",
+      "title": "Figure Captions for Raman-X Report",
+      "display_name": "图注_figure captions (v1)",
+      "fields": {
+        "authors": [
+          "Li Wei"
+        ],
+        "doc_type": "figure",
+        "is_latest": true,
+        "language": "en",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "status": "active",
+        "title": "Figure Captions for Raman-X Report",
+        "version_label": "v1",
+        "year": 2024
+      },
+      "provenance": {
+        "authors": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "line 2",
+          "method": "line_regex:authors",
+          "confidence": "high"
+        },
+        "doc_type": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "line 6",
+          "method": "line_regex:doc_type",
+          "confidence": "high"
+        },
+        "is_latest": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "language": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "char 0-4000",
+          "method": "language_heuristic",
+          "confidence": "medium"
+        },
+        "project": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "line 4",
+          "method": "line_regex:project",
+          "confidence": "high"
+        },
+        "project_id": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "line 5",
+          "method": "line_regex:project_id",
+          "confidence": "high"
+        },
+        "status": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "title": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "line 1",
+          "method": "line_regex:title",
+          "confidence": "high"
+        },
+        "version_label": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "filename",
+          "method": "filename_version_regex",
+          "confidence": "medium"
+        },
+        "year": {
+          "source": "图注_figure captions (v1).txt",
+          "locator": "line 3",
+          "method": "line_regex:year",
+          "confidence": "high"
+        }
+      },
+      "conflicts": [],
+      "instances": [
+        {
+          "content_id": "c-6c833e061852",
+          "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+          "version_label": "v1",
+          "is_latest": true,
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+          "rel_path": "Raman-X/图注_figure captions (v1).txt"
+        }
+      ],
+      "version_count": 1,
+      "latest_content_id": "c-6c833e061852",
+      "latest_sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "files": [
+        {
+          "file_id": "f009",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+          "rel_path": "Raman-X/图注_figure captions (v1).txt",
+          "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb"
+        }
+      ]
+    },
+    {
+      "doc_id": "实验记录_labnotebook最终",
+      "title": "实验记录 Lab Notebook Excerpt",
+      "display_name": "实验记录_lab notebook [最终]",
+      "fields": {
+        "authors": [
+          "Chen Hao"
+        ],
+        "doc_type": "notebook",
+        "is_latest": true,
+        "language": "en",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "status": "active",
+        "tags": [
+          "实验记录",
+          "SRM-2244",
+          "拉曼"
+        ],
+        "title": "实验记录 Lab Notebook Excerpt",
+        "version_label": "final",
+        "year": 2024
+      },
+      "provenance": {
+        "authors": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "doc_type": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "is_latest": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "language": {
+          "source": "实验记录_lab notebook [最终].md",
+          "locator": "char 0-4000",
+          "method": "language_heuristic",
+          "confidence": "medium"
+        },
+        "project": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project_id": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "status": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "tags": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "merged_tags:catalog",
+          "confidence": "high"
+        },
+        "title": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "version_label": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "year": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 6 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        }
+      },
+      "conflicts": [],
+      "instances": [
+        {
+          "content_id": "c-68ca85a6ba80",
+          "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+          "version_label": "final",
+          "is_latest": true,
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+          "rel_path": "Raman-X/实验记录_lab notebook [最终].md"
+        }
+      ],
+      "version_count": 1,
+      "latest_content_id": "c-68ca85a6ba80",
+      "latest_sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "files": [
+        {
+          "file_id": "f010",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+          "rel_path": "Raman-X/实验记录_lab notebook [最终].md",
+          "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f"
+        }
+      ]
+    },
+    {
+      "doc_id": "raw_spectra_2024_trashed",
+      "title": "Raw Raman Spectra 2024",
+      "display_name": "raw_spectra_2024_trashed",
+      "fields": {
+        "authors": [
+          "Li Wei"
+        ],
+        "doc_type": "data",
+        "is_latest": true,
+        "language": "en",
+        "notes": "532 nm excitation",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "status": "active",
+        "tags": [
+          "raw data",
+          "spectra"
+        ],
+        "title": "Raw Raman Spectra 2024",
+        "version_label": "v1",
+        "year": 2024,
+        "year_from_filename": 2024
+      },
+      "provenance": {
+        "authors": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "doc_type": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "is_latest": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "language": {
+          "source": "raw_spectra_2024_trashed.csv",
+          "locator": "char 0-4000",
+          "method": "language_heuristic",
+          "confidence": "medium"
+        },
+        "notes": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "project_id": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "status": {
+          "source": "derived",
+          "locator": "versions.latest",
+          "method": "derived_from_version_chain",
+          "confidence": "high"
+        },
+        "tags": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "title": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "version_label": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "year": {
+          "source": "metadata_catalog.csv",
+          "locator": "row 3 (metadata_catalog.csv)",
+          "method": "catalog",
+          "confidence": "high"
+        },
+        "year_from_filename": {
+          "source": "raw_spectra_2024_trashed.csv",
+          "locator": "filename",
+          "method": "filename_year_regex",
+          "confidence": "low"
+        }
+      },
+      "conflicts": [],
+      "instances": [
+        {
+          "content_id": "c-0e3807924864",
+          "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+          "version_label": "v1",
+          "is_latest": true,
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+          "rel_path": "raw_spectra_2024_trashed.csv"
+        }
+      ],
+      "version_count": 1,
+      "latest_content_id": "c-0e3807924864",
+      "latest_sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "files": [
+        {
+          "file_id": "f012",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+          "rel_path": "raw_spectra_2024_trashed.csv",
+          "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2"
+        }
+      ]
+    }
+  ],
+  "duplicates": {
+    "groups": [
+      {
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "size": 902,
+        "count": 3,
+        "primary_file_id": "f006",
+        "primary_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+        "primary_rel_path": "Raman-X/raman_report_v2.md",
+        "alias_file_ids": [
+          "f005",
+          "f007"
+        ],
+        "alias_paths": [
+          "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+          "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md"
+        ],
+        "members": [
+          {
+            "file_id": "f006",
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+            "rel_path": "Raman-X/raman_report_v2.md",
+            "zone": "main",
+            "anomalies": []
+          },
+          {
+            "file_id": "f005",
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+            "rel_path": "Raman-X/raman_report_v2 - Copy.md",
+            "zone": "main",
+            "anomalies": [
+              "copy_marker"
+            ]
+          },
+          {
+            "file_id": "f007",
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md",
+            "rel_path": "Raman-X/raman_report_v2_copy.md",
+            "zone": "main",
+            "anomalies": [
+              "copy_marker"
+            ]
+          }
+        ],
+        "reason": "identical_sha256"
+      }
+    ],
+    "stats": {
+      "groups": 1,
+      "alias_files": 2,
+      "bytes_saved": 1804
+    }
+  },
+  "aliases": [
+    {
+      "alias_file_id": "f005",
+      "alias_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+      "alias_rel_path": "Raman-X/raman_report_v2 - Copy.md",
+      "canonical_file_id": "f006",
+      "canonical_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "relation": "exact_duplicate",
+      "evidence": "identical_sha256"
+    },
+    {
+      "alias_file_id": "f007",
+      "alias_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md",
+      "alias_rel_path": "Raman-X/raman_report_v2_copy.md",
+      "canonical_file_id": "f006",
+      "canonical_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "relation": "exact_duplicate",
+      "evidence": "identical_sha256"
+    }
+  ],
+  "versions": {
+    "chains": [
+      {
+        "doc_id": "RX-AN-002",
+        "title": "Analysis Summary and Peak Fitting",
+        "version_count": 1,
+        "versions": [
+          {
+            "order": 1,
+            "content_id": "c-b12f4ca9a602",
+            "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+            "size": 500,
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+            "rel_path": "Raman-X/analysis_summary.txt",
+            "version_label": "v1.0",
+            "version_number": null,
+            "date": null,
+            "year": 2023,
+            "mtime": "2026-12-14T16:45:31Z",
+            "media_type": "text",
+            "status": "active",
+            "is_latest": true,
+            "supersedes": null,
+            "superseded_by": null,
+            "alias_paths": [],
+            "alias_file_ids": [
+              "f003"
+            ],
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+            "organized_rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt"
+          }
+        ],
+        "latest_version": {
+          "content_id": "c-b12f4ca9a602",
+          "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+          "rel_path": "Raman-X/analysis_summary.txt",
+          "version_label": "v1.0",
+          "evidence": "single_version",
+          "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+          "organized_rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt"
+        },
+        "order_evidence": [],
+        "order_basis": [],
+        "order_uncertain": false,
+        "obsolete_version_ids": [],
+        "files": [
+          "f003"
+        ]
+      },
+      {
+        "doc_id": "raman_report",
+        "title": "Raman Spectroscopy Analysis Report",
+        "version_count": 2,
+        "versions": [
+          {
+            "order": 1,
+            "content_id": "c-8c266329d297",
+            "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+            "size": 723,
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+            "rel_path": "Raman-X/raman_report_v1.md",
+            "version_label": "v1",
+            "version_number": 1.0,
+            "date": "2023-11-20",
+            "year": 2023,
+            "mtime": "2026-12-14T16:45:31Z",
+            "media_type": "markdown",
+            "status": "obsolete",
+            "is_latest": false,
+            "supersedes": null,
+            "superseded_by": "c-7c35e2ce0de1",
+            "alias_paths": [],
+            "alias_file_ids": [
+              "f004"
+            ],
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\report\\Raman Spectroscopy Analysis Report.md",
+            "organized_rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md"
+          },
+          {
+            "order": 2,
+            "content_id": "c-7c35e2ce0de1",
+            "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+            "size": 902,
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+            "rel_path": "Raman-X/raman_report_v2.md",
+            "version_label": "v2",
+            "version_number": 2.0,
+            "date": "2024-05-12",
+            "year": 2024,
+            "mtime": "2026-12-14T16:45:31Z",
+            "media_type": "markdown",
+            "status": "active",
+            "is_latest": true,
+            "supersedes": "c-8c266329d297",
+            "superseded_by": null,
+            "alias_paths": [
+              "Raman-X/raman_report_v2 - Copy.md",
+              "Raman-X/raman_report_v2_copy.md"
+            ],
+            "alias_file_ids": [
+              "f006",
+              "f005",
+              "f007"
+            ],
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+            "organized_rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md"
+          }
+        ],
+        "latest_version": {
+          "content_id": "c-7c35e2ce0de1",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "Raman-X/raman_report_v2.md",
+          "version_label": "v2",
+          "evidence": "explicit_is_latest_flag",
+          "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+          "organized_rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md"
+        },
+        "order_evidence": [
+          {
+            "older": "c-8c266329d297",
+            "newer": "c-7c35e2ce0de1",
+            "relation": "supersedes",
+            "evidence": {
+              "source_file": "version_notes.md",
+              "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+              "line": 3,
+              "quote": "1. raman_report_v2.md supersedes raman_report_v1.md."
+            },
+            "method": "admin_note"
+          }
+        ],
+        "order_basis": [
+          "explicit_supersedes_relations",
+          "version_label:v1<v2"
+        ],
+        "order_uncertain": false,
+        "obsolete_version_ids": [
+          "c-8c266329d297"
+        ],
+        "files": [
+          "f004",
+          "f005",
+          "f006",
+          "f007"
+        ]
+      },
+      {
+        "doc_id": "sample_prep_protocol",
+        "title": "Thin-film Sample Preparation Protocol",
+        "version_count": 1,
+        "versions": [
+          {
+            "order": 1,
+            "content_id": "c-99e75072a4b9",
+            "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+            "size": 411,
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+            "rel_path": "Raman-X/sample_prep_protocol.md",
+            "version_label": "v1",
+            "version_number": null,
+            "date": null,
+            "year": 2023,
+            "mtime": "2026-12-14T16:45:31Z",
+            "media_type": "markdown",
+            "status": "active",
+            "is_latest": true,
+            "supersedes": null,
+            "superseded_by": null,
+            "alias_paths": [],
+            "alias_file_ids": [
+              "f008"
+            ],
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+            "organized_rel_path": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md"
+          }
+        ],
+        "latest_version": {
+          "content_id": "c-99e75072a4b9",
+          "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+          "rel_path": "Raman-X/sample_prep_protocol.md",
+          "version_label": "v1",
+          "evidence": "explicit_is_latest_flag",
+          "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+          "organized_rel_path": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md"
+        },
+        "order_evidence": [],
+        "order_basis": [],
+        "order_uncertain": false,
+        "obsolete_version_ids": [],
+        "files": [
+          "f008"
+        ]
+      },
+      {
+        "doc_id": "图注_figurecaptions",
+        "title": "Figure Captions for Raman-X Report",
+        "version_count": 1,
+        "versions": [
+          {
+            "order": 1,
+            "content_id": "c-6c833e061852",
+            "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+            "size": 331,
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+            "rel_path": "Raman-X/图注_figure captions (v1).txt",
+            "version_label": "v1",
+            "version_number": 1.0,
+            "date": null,
+            "year": 2024,
+            "mtime": "2026-12-14T16:45:31Z",
+            "media_type": "text",
+            "status": "active",
+            "is_latest": true,
+            "supersedes": null,
+            "superseded_by": null,
+            "alias_paths": [],
+            "alias_file_ids": [
+              "f009"
+            ],
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+            "organized_rel_path": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt"
+          }
+        ],
+        "latest_version": {
+          "content_id": "c-6c833e061852",
+          "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+          "rel_path": "Raman-X/图注_figure captions (v1).txt",
+          "version_label": "v1",
+          "evidence": "single_version",
+          "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+          "organized_rel_path": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt"
+        },
+        "order_evidence": [],
+        "order_basis": [],
+        "order_uncertain": false,
+        "obsolete_version_ids": [],
+        "files": [
+          "f009"
+        ]
+      },
+      {
+        "doc_id": "实验记录_labnotebook最终",
+        "title": "实验记录 Lab Notebook Excerpt",
+        "version_count": 1,
+        "versions": [
+          {
+            "order": 1,
+            "content_id": "c-68ca85a6ba80",
+            "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+            "size": 415,
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+            "rel_path": "Raman-X/实验记录_lab notebook [最终].md",
+            "version_label": "final",
+            "version_number": null,
+            "date": null,
+            "year": 2024,
+            "mtime": "2026-12-14T16:45:31Z",
+            "media_type": "markdown",
+            "status": "active",
+            "is_latest": true,
+            "supersedes": null,
+            "superseded_by": null,
+            "alias_paths": [],
+            "alias_file_ids": [
+              "f010"
+            ],
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+            "organized_rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md"
+          }
+        ],
+        "latest_version": {
+          "content_id": "c-68ca85a6ba80",
+          "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+          "rel_path": "Raman-X/实验记录_lab notebook [最终].md",
+          "version_label": "final",
+          "evidence": "single_version",
+          "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+          "organized_rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md"
+        },
+        "order_evidence": [],
+        "order_basis": [],
+        "order_uncertain": false,
+        "obsolete_version_ids": [],
+        "files": [
+          "f010"
+        ]
+      },
+      {
+        "doc_id": "raw_spectra_2024_trashed",
+        "title": "Raw Raman Spectra 2024",
+        "version_count": 1,
+        "versions": [
+          {
+            "order": 1,
+            "content_id": "c-0e3807924864",
+            "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+            "size": 281,
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+            "rel_path": "raw_spectra_2024_trashed.csv",
+            "version_label": "v1",
+            "version_number": null,
+            "date": null,
+            "year": 2024,
+            "mtime": "2026-12-14T16:45:31Z",
+            "media_type": "csv",
+            "status": "active",
+            "is_latest": true,
+            "supersedes": null,
+            "superseded_by": null,
+            "alias_paths": [],
+            "alias_file_ids": [
+              "f012"
+            ],
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+            "organized_rel_path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv"
+          }
+        ],
+        "latest_version": {
+          "content_id": "c-0e3807924864",
+          "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+          "rel_path": "raw_spectra_2024_trashed.csv",
+          "version_label": "v1",
+          "evidence": "single_version",
+          "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+          "organized_rel_path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv"
+        },
+        "order_evidence": [],
+        "order_basis": [],
+        "order_uncertain": false,
+        "obsolete_version_ids": [],
+        "files": [
+          "f012"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "type": "supersedes",
+        "newer": "f006",
+        "older": "f004",
+        "evidence": {
+          "source_file": "version_notes.md",
+          "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+          "line": 3,
+          "quote": "1. raman_report_v2.md supersedes raman_report_v1.md."
+        },
+        "method": "admin_note"
+      },
+      {
+        "type": "alias",
+        "a": "f007",
+        "b": "f006",
+        "evidence": {
+          "source_file": "version_notes.md",
+          "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+          "line": 4,
+          "quote": "2. raman_report_v2_copy.md is an exact duplicate of raman_report_v2.md."
+        },
+        "method": "admin_note"
+      },
+      {
+        "type": "alias",
+        "a": "f005",
+        "b": "f006",
+        "evidence": {
+          "source_file": "version_notes.md",
+          "source_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+          "line": 5,
+          "quote": "3. raman_report_v2 - Copy.md is a copy of raman_report_v2.md."
+        },
+        "method": "admin_note"
+      }
+    ],
+    "diffs": [
+      {
+        "doc_id": "raman_report",
+        "from_content_id": "c-8c266329d297",
+        "to_content_id": "c-7c35e2ce0de1",
+        "from_version_label": "v1",
+        "to_version_label": "v2",
+        "from_sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+        "to_sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "size_delta": 179,
+        "diff_type": "text",
+        "lines_added": 16,
+        "lines_removed": 11,
+        "similarity": 0.7397,
+        "diff_lines": [
+          "--- older",
+          "+++ newer",
+          "@@ -3,4 +3,4 @@",
+          " authors: [Li Wei, Zhang Min]",
+          "-year: 2023",
+          "-date: 2023-11-20",
+          "+year: 2024",
+          "+date: 2024-05-12",
+          " project: Raman-X",
+          "@@ -8,8 +8,8 @@",
+          " doc_type: report",
+          "-version: v1",
+          "+version: v2",
+          " tags: [raman, spectroscopy, thin-film]",
+          "-doi: 10.5555/example.rx.2023.001",
+          "+doi: 10.5555/example.rx.2024.002",
+          " ---",
+          " ",
+          "-# Raman Spectroscopy Analysis Report (v1)",
+          "+# Raman Spectroscopy Analysis Report (v2)",
+          " ",
+          "@@ -17,4 +17,4 @@",
+          " ",
+          "-We measured Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser.",
+          "-Calibration standard SRM-2244 was used for wavenumber calibration.",
+          "+We measured Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser.",
+          "+Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration.",
+          " ",
+          "@@ -22,7 +22,12 @@",
+          " ",
+          "-Peak positions at 520 cm-1 and 960 cm-1 were observed in all samples.",
+          "-The film thickness estimate derived from the intensity ratio is 42 +/- 8 nm.",
+          "+Peak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed in all samples.",
+          "+The film thickness estimate derived from the intensity ratio is 55 +/- 6 nm.",
+          " ",
+          "-## Limitations",
+          "+## Response to review",
+          " ",
+          "-Only four samples were measured; no temperature-dependent measurements were performed.",
+          "+Two additional samples (RX-E, RX-F) were added and the peak fitting was repeated with",
+          "+Lorentzian profiles. Residuals are below 2 percent for all fitted peaks.",
+          "+",
+          "+## Data availability",
+          "+",
+          "+Raw spectra are available in raw_spectra_2024.csv."
+        ],
+        "diff_truncated": false,
+        "chars_older": 723,
+        "chars_newer": 902,
+        "content_identical_after_whitespace_normalization": false,
+        "changed": true
+      }
+    ],
+    "stats": {
+      "chains": 6,
+      "versioned_docs": 1,
+      "total_versions": 7,
+      "uncertain_chains": 0
+    }
+  },
+  "recovery": {
+    "recovered": [
+      {
+        "file_id": "f012",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+        "rel_path": "raw_spectra_2024_trashed.csv",
+        "name": "raw_spectra_2024_trashed.csv",
+        "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+        "size": 281,
+        "zone": "recovery",
+        "match_type": "expected_hash_match",
+        "matched_entry_id": "e003",
+        "matched_file_id": null,
+        "action": "restore",
+        "reason": "sha256 matches index entry e003 that was missing on disk",
+        "verified": true,
+        "expected_path": "Raman-X/raw_spectra_2024.csv"
+      }
+    ],
+    "quarantined": [],
+    "unmatched": [],
+    "ignored_duplicates": [],
+    "unresolved_missing": [
+      {
+        "entry_id": "e004",
+        "expected_path": "Raman-X/analysis_summary.txt",
+        "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+        "status": "hash_mismatch",
+        "matched_file_id": "f003",
+        "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d"
+      },
+      {
+        "entry_id": "e005",
+        "expected_path": "Raman-X/missing_report.md",
+        "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+        "status": "missing",
+        "matched_file_id": null,
+        "note": "no matching file in the main library"
+      }
+    ],
+    "recovery_dirs": [
+      "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash"
+    ]
+  },
+  "index": {
+    "sources": [
+      "library_index.json"
+    ],
+    "summary": {
+      "source_files": [
+        "f002"
+      ],
+      "entries_total": 6,
+      "ok": 3,
+      "hash_mismatch": 1,
+      "size_mismatch": 0,
+      "missing": 2,
+      "extra": 5,
+      "rebuilt_entries": 7
+    },
+    "comparisons": [
+      {
+        "entry_id": "e001",
+        "source_file": "library_index.json",
+        "row": 1,
+        "expected_path": "Raman-X/raman_report_v1.md",
+        "expected_sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+        "expected_size": 723,
+        "expected_doc_id": null,
+        "matched_file_id": "f004",
+        "matched_via": "sha256",
+        "actual_path": "Raman-X/raman_report_v1.md",
+        "actual_sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+        "actual_size": 723,
+        "status": "ok",
+        "note": null,
+        "recovery_candidate_file_id": null
+      },
+      {
+        "entry_id": "e002",
+        "source_file": "library_index.json",
+        "row": 2,
+        "expected_path": "Raman-X/raman_report_v2.md",
+        "expected_sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "expected_size": 902,
+        "expected_doc_id": null,
+        "matched_file_id": "f006",
+        "matched_via": "sha256",
+        "actual_path": "Raman-X/raman_report_v2.md",
+        "actual_sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "actual_size": 902,
+        "status": "ok",
+        "note": null,
+        "recovery_candidate_file_id": null
+      },
+      {
+        "entry_id": "e003",
+        "source_file": "library_index.json",
+        "row": 3,
+        "expected_path": "Raman-X/raw_spectra_2024.csv",
+        "expected_sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+        "expected_size": 281,
+        "expected_doc_id": null,
+        "matched_file_id": null,
+        "matched_via": null,
+        "actual_path": null,
+        "actual_sha256": null,
+        "actual_size": null,
+        "status": "missing",
+        "note": "expected content found only in recovery location raw_spectra_2024_trashed.csv; pending restore",
+        "recovery_candidate_file_id": "f012"
+      },
+      {
+        "entry_id": "e004",
+        "source_file": "library_index.json",
+        "row": 4,
+        "expected_path": "Raman-X/analysis_summary.txt",
+        "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+        "expected_size": 812,
+        "expected_doc_id": null,
+        "matched_file_id": "f003",
+        "matched_via": "path",
+        "actual_path": "Raman-X/analysis_summary.txt",
+        "actual_sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+        "actual_size": 500,
+        "status": "hash_mismatch",
+        "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d",
+        "recovery_candidate_file_id": null
+      },
+      {
+        "entry_id": "e005",
+        "source_file": "library_index.json",
+        "row": 5,
+        "expected_path": "Raman-X/missing_report.md",
+        "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+        "expected_size": 1234,
+        "expected_doc_id": null,
+        "matched_file_id": null,
+        "matched_via": null,
+        "actual_path": null,
+        "actual_sha256": null,
+        "actual_size": null,
+        "status": "missing",
+        "note": "no matching file in the main library",
+        "recovery_candidate_file_id": null
+      },
+      {
+        "entry_id": "e006",
+        "source_file": "library_index.json",
+        "row": 6,
+        "expected_path": "Raman-X/sample_prep_protocol.md",
+        "expected_sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+        "expected_size": 411,
+        "expected_doc_id": null,
+        "matched_file_id": "f008",
+        "matched_via": "sha256",
+        "actual_path": "Raman-X/sample_prep_protocol.md",
+        "actual_sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+        "actual_size": 411,
+        "status": "ok",
+        "note": null,
+        "recovery_candidate_file_id": null
+      }
+    ],
+    "extras": [
+      {
+        "file_id": "f002",
+        "path": "library_index.json",
+        "sha256": "a0374a2def20f345a35bd6264ad3861b38a2b3cceb0a3e67a5482f55f2b164dd",
+        "size": 1049,
+        "media_type": "json",
+        "status": "extra"
+      },
+      {
+        "file_id": "f005",
+        "path": "Raman-X/raman_report_v2 - Copy.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "size": 902,
+        "media_type": "markdown",
+        "status": "extra"
+      },
+      {
+        "file_id": "f007",
+        "path": "Raman-X/raman_report_v2_copy.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "size": 902,
+        "media_type": "markdown",
+        "status": "extra"
+      },
+      {
+        "file_id": "f009",
+        "path": "Raman-X/图注_figure captions (v1).txt",
+        "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+        "size": 331,
+        "media_type": "text",
+        "status": "extra"
+      },
+      {
+        "file_id": "f010",
+        "path": "Raman-X/实验记录_lab notebook [最终].md",
+        "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+        "size": 415,
+        "media_type": "markdown",
+        "status": "extra"
+      }
+    ],
+    "rebuilt": {
+      "entries": [
+        {
+          "index_id": "idx-001",
+          "doc_id": "RX-AN-002",
+          "path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+          "abs_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+          "name": "Analysis Summary and Peak Fitting.txt",
+          "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+          "size": 500,
+          "media_type": "text",
+          "version_label": "v1.0",
+          "is_latest": true,
+          "in_original_index": true,
+          "original_entry_status": "hash_mismatch"
+        },
+        {
+          "index_id": "idx-002",
+          "doc_id": "sample_prep_protocol",
+          "path": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md",
+          "abs_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+          "name": "Thin-film Sample Preparation Protocol.md",
+          "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+          "size": 411,
+          "media_type": "markdown",
+          "version_label": "v1",
+          "is_latest": true,
+          "in_original_index": true,
+          "original_entry_status": "ok"
+        },
+        {
+          "index_id": "idx-003",
+          "doc_id": "raman_report",
+          "path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+          "abs_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\report\\Raman Spectroscopy Analysis Report.md",
+          "name": "Raman Spectroscopy Analysis Report.md",
+          "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+          "size": 723,
+          "media_type": "markdown",
+          "version_label": "v1",
+          "is_latest": false,
+          "in_original_index": true,
+          "original_entry_status": "ok"
+        },
+        {
+          "index_id": "idx-004",
+          "doc_id": "raw_spectra_2024_trashed",
+          "path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+          "abs_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+          "name": "Raw Raman Spectra 2024.csv",
+          "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+          "size": 281,
+          "media_type": "csv",
+          "version_label": "v1",
+          "is_latest": true,
+          "in_original_index": false,
+          "original_entry_status": "not_listed"
+        },
+        {
+          "index_id": "idx-005",
+          "doc_id": "图注_figurecaptions",
+          "path": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt",
+          "abs_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+          "name": "Figure Captions for Raman-X Report.txt",
+          "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+          "size": 331,
+          "media_type": "text",
+          "version_label": "v1",
+          "is_latest": true,
+          "in_original_index": false,
+          "original_entry_status": "not_listed"
+        },
+        {
+          "index_id": "idx-006",
+          "doc_id": "实验记录_labnotebook最终",
+          "path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+          "abs_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+          "name": "实验记录 Lab Notebook Excerpt.md",
+          "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+          "size": 415,
+          "media_type": "markdown",
+          "version_label": "final",
+          "is_latest": true,
+          "in_original_index": false,
+          "original_entry_status": "not_listed"
+        },
+        {
+          "index_id": "idx-007",
+          "doc_id": "raman_report",
+          "path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "abs_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+          "name": "Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "size": 902,
+          "media_type": "markdown",
+          "version_label": "v2",
+          "is_latest": true,
+          "in_original_index": true,
+          "original_entry_status": "ok"
+        }
+      ]
+    },
+    "built_at": "2026-12-17T04:42:07Z"
+  },
+  "queries": [
+    {
+      "question_id": "Q1",
+      "question": "Which version of the Raman Spectroscopy Analysis Report is the latest and should be cited?",
+      "question_type": "latest",
+      "status": "answered",
+      "answer": "raman_report -> library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md (v2, latest)",
+      "answer_value": [
+        {
+          "doc_id": "raman_report",
+          "latest": {
+            "content_id": "c-7c35e2ce0de1",
+            "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+            "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+            "rel_path": "Raman-X/raman_report_v2.md",
+            "version_label": "v2",
+            "evidence": "explicit_is_latest_flag",
+            "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+            "organized_rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md"
+          },
+          "version_count": 2,
+          "order_basis": [
+            "explicit_supersedes_relations",
+            "version_label:v1<v2"
+          ],
+          "order_uncertain": false
+        }
+      ],
+      "confidence": "high",
+      "method": "deterministic",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "doc_id": "raman_report",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "version_label": "v2",
+          "snippet": "version chain: v1(8c266329), v2(7c35e2ce)",
+          "locator": "version_chain:raman_report",
+          "source": "versions"
+        },
+        {
+          "doc_id": "raman_report",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "version_label": "v2",
+          "snippet": "marked as latest version",
+          "locator": "versions[2]",
+          "source": "versions"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "question_id": "Q2",
+      "question": "Which files are exact duplicates (identical content) of raman_report_v2.md?",
+      "question_type": "duplicate",
+      "status": "answered",
+      "answer": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md (sha256 7c35e2ce0de1) is byte-identical to source copies: Raman-X/raman_report_v2 - Copy.md, Raman-X/raman_report_v2_copy.md — they map to the same organized file",
+      "answer_value": {
+        "content_id": "c-7c35e2ce0de1",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "organized_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+        "alias_copies": [
+          {
+            "source_path": "Raman-X/raman_report_v2 - Copy.md",
+            "organized_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+            "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+            "disposition": "duplicate_alias"
+          },
+          {
+            "source_path": "Raman-X/raman_report_v2_copy.md",
+            "organized_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+            "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+            "disposition": "duplicate_alias"
+          }
+        ]
+      },
+      "confidence": "high",
+      "method": "deterministic",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "doc_id": "raman_report",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "snippet": "identical source copies: Raman-X/raman_report_v2 - Copy.md, Raman-X/raman_report_v2_copy.md",
+          "locator": "sha256 group 7c35e2ce0de1",
+          "source": "duplicates"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "question_id": "Q3",
+      "question": "Who are the authors of the Raman Spectroscopy Analysis Report and in which year was the latest version produced?",
+      "question_type": "author_year",
+      "status": "answered",
+      "answer": "raman_report authors: ['Li Wei', 'Zhang Min']; raman_report year: 2024",
+      "answer_value": [
+        {
+          "doc_id": "raman_report",
+          "authors": [
+            "Li Wei",
+            "Zhang Min"
+          ]
+        },
+        {
+          "doc_id": "raman_report",
+          "year": 2024
+        }
+      ],
+      "confidence": "high",
+      "method": "deterministic",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "doc_id": "raman_report",
+          "path": "metadata_catalog.csv",
+          "snippet": "authors = ['Li Wei', 'Zhang Min']",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "source": "catalog"
+        },
+        {
+          "doc_id": "raman_report",
+          "path": "metadata_catalog.csv",
+          "snippet": "year = 2024",
+          "locator": "row 2 (metadata_catalog.csv)",
+          "source": "catalog"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "question_id": "Q4",
+      "question": "What is the SHA-256 hash of raw_spectra_2024.csv?",
+      "question_type": "hash",
+      "status": "answered",
+      "answer": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv: 0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "answer_value": [
+        {
+          "doc_id": "raw_spectra_2024_trashed",
+          "rel_path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+          "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+          "version_label": "v1",
+          "is_latest": true
+        }
+      ],
+      "confidence": "high",
+      "method": "deterministic",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+          "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+          "snippet": "sha256 of library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+          "locator": "manifest",
+          "source": "inventory"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "question_id": "Q5",
+      "question": "Which documents mention calibration standard SRM-2244?",
+      "question_type": "mention",
+      "status": "answered",
+      "answer": "Documents matching the query terms (4): library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt [calibration, standard, SRM-2244]; library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md [calibration, standard, SRM-2244]; library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md [calibration, standard, SRM-2244]; library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md [SRM-2244]",
+      "answer_value": [
+        {
+          "doc_id": "RX-AN-002",
+          "rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+          "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+          "version_label": "v1.0",
+          "matched_terms": [
+            "calibration",
+            "standard",
+            "SRM-2244"
+          ],
+          "snippet": "...N-002 Doc Type: analysis Version: v1.0 Keywords: peak fitting, Lorentzian, calibration, SRM-2244 DOI: 10.5555/example.rx.2024.007 Summary Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration...",
+          "locator": "line 10, chars 228-239",
+          "source": "full_text_scan"
+        },
+        {
+          "doc_id": "raman_report",
+          "rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+          "version_label": "v1",
+          "matched_terms": [
+            "calibration",
+            "standard",
+            "SRM-2244"
+          ],
+          "snippet": "...Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser. Calibration standard SRM-2244 was used for wavenumber calibration. ## Findings Peak positions at 520 cm-1 and 960 cm-1 were observed in all samples. The film t...",
+          "locator": "line 19, chars 391-402",
+          "source": "full_text_scan"
+        },
+        {
+          "doc_id": "raman_report",
+          "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "version_label": "v2",
+          "matched_terms": [
+            "calibration",
+            "standard",
+            "SRM-2244"
+          ],
+          "snippet": "...Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser. Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration. ## Findings Peak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed...",
+          "locator": "line 19, chars 391-402",
+          "source": "full_text_scan"
+        },
+        {
+          "doc_id": "实验记录_labnotebook最终",
+          "rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+          "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+          "version_label": "final",
+          "matched_terms": [
+            "SRM-2244"
+          ],
+          "snippet": "...Project ID: RX-2023-014 Doc Type: notebook Version: final Keywords: 实验记录, SRM-2244, 拉曼 # 实验记录（节选） 2024-04-18: 使用 SRM-2244 校准 532 nm 激光光路，重复三次测量样品 RX-E 与 RX-F。 2024-04-19: 观察到 520 cm-1 与 960 cm-1 峰位稳定，强度波动小于 3%。",
+          "locator": "line 9, chars 170-178",
+          "source": "full_text_scan"
+        }
+      ],
+      "confidence": "high",
+      "method": "deterministic_full_text_scan",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "doc_id": "RX-AN-002",
+          "rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+          "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+          "version_label": "v1.0",
+          "matched_terms": [
+            "calibration",
+            "standard",
+            "SRM-2244"
+          ],
+          "snippet": "...N-002 Doc Type: analysis Version: v1.0 Keywords: peak fitting, Lorentzian, calibration, SRM-2244 DOI: 10.5555/example.rx.2024.007 Summary Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration...",
+          "locator": "line 10, chars 228-239",
+          "source": "full_text_scan"
+        },
+        {
+          "doc_id": "raman_report",
+          "rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+          "version_label": "v1",
+          "matched_terms": [
+            "calibration",
+            "standard",
+            "SRM-2244"
+          ],
+          "snippet": "...Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser. Calibration standard SRM-2244 was used for wavenumber calibration. ## Findings Peak positions at 520 cm-1 and 960 cm-1 were observed in all samples. The film t...",
+          "locator": "line 19, chars 391-402",
+          "source": "full_text_scan"
+        },
+        {
+          "doc_id": "raman_report",
+          "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "version_label": "v2",
+          "matched_terms": [
+            "calibration",
+            "standard",
+            "SRM-2244"
+          ],
+          "snippet": "...Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser. Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration. ## Findings Peak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed...",
+          "locator": "line 19, chars 391-402",
+          "source": "full_text_scan"
+        },
+        {
+          "doc_id": "实验记录_labnotebook最终",
+          "rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+          "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+          "version_label": "final",
+          "matched_terms": [
+            "SRM-2244"
+          ],
+          "snippet": "...Project ID: RX-2023-014 Doc Type: notebook Version: final Keywords: 实验记录, SRM-2244, 拉曼 # 实验记录（节选） 2024-04-18: 使用 SRM-2244 校准 532 nm 激光光路，重复三次测量样品 RX-E 与 RX-F。 2024-04-19: 观察到 520 cm-1 与 960 cm-1 峰位稳定，强度波动小于 3%。",
+          "locator": "line 9, chars 170-178",
+          "source": "full_text_scan"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "question_id": "Q6",
+      "question": "Which index entries are missing or have a hash mismatch, and were they recovered?",
+      "question_type": "missing",
+      "status": "answered",
+      "answer": "Index entries needing attention (3): e003 (Raman-X/raw_spectra_2024.csv): recovered from raw_spectra_2024_trashed.csv (verified); e004 (Raman-X/analysis_summary.txt): unresolved_hash_mismatch; e005 (Raman-X/missing_report.md): unresolved_missing",
+      "answer_value": {
+        "entries": [
+          {
+            "entry_id": "e003",
+            "expected_path": "Raman-X/raw_spectra_2024.csv",
+            "expected_sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+            "status": "missing",
+            "envelope": {
+              "resolution": "recovered",
+              "recovered_from": "raw_spectra_2024_trashed.csv",
+              "verified": true
+            }
+          },
+          {
+            "entry_id": "e004",
+            "expected_path": "Raman-X/analysis_summary.txt",
+            "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+            "status": "hash_mismatch",
+            "envelope": {
+              "resolution": "unresolved_hash_mismatch",
+              "actual_path": "Raman-X/analysis_summary.txt",
+              "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d"
+            }
+          },
+          {
+            "entry_id": "e005",
+            "expected_path": "Raman-X/missing_report.md",
+            "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+            "status": "missing",
+            "envelope": {
+              "resolution": "unresolved_missing"
+            }
+          }
+        ],
+        "skipped_or_quarantined": [],
+        "unresolved_missing": [
+          {
+            "entry_id": "e004",
+            "expected_path": "Raman-X/analysis_summary.txt",
+            "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+            "status": "hash_mismatch",
+            "matched_file_id": "f003",
+            "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d"
+          },
+          {
+            "entry_id": "e005",
+            "expected_path": "Raman-X/missing_report.md",
+            "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+            "status": "missing",
+            "matched_file_id": null,
+            "note": "no matching file in the main library"
+          }
+        ]
+      },
+      "confidence": "high",
+      "method": "deterministic",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "snippet": "[{\"entry_id\": \"e003\", \"expected_path\": \"Raman-X/raw_spectra_2024.csv\", \"expected_sha256\": \"0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2\", \"status\": \"missing\", \"envelope\": {\"resolution\": \"recovered\", \"recovered_from\": \"raw_spectra_2024_trashed.csv\", \"verified\": true}}, {\"entry_id\": \"e004\", \"expected_path\": \"Raman-X/analysis_summary.txt\", \"expected_sha256\": \"e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823\", \"status\": \"hash_mismatch\", \"envelope\": {\"resolution\": ",
+          "locator": "index.comparisons",
+          "source": "index"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "question_id": "Q7",
+      "question": "What changed between version 1 and version 2 of the Raman report?",
+      "question_type": "diff",
+      "status": "answered",
+      "answer": "v1 -> v2: +16/-11 lines, similarity 0.740, size delta +179 bytes. Added/updated (extract): year: 2024 | date: 2024-05-12 | version: v2 | doi: 10.5555/example.rx.2024.002 | # Raman Spectroscopy Analysis Report (v2). Removed/replaced (extract): year: 2023 | date: 2023-11-20 | version: v1 | doi: 10.5555/example.rx.2023.001 | # Raman Spectroscopy Analysis Report (v1)",
+      "answer_value": [
+        {
+          "doc_id": "raman_report",
+          "from_content_id": "c-8c266329d297",
+          "to_content_id": "c-7c35e2ce0de1",
+          "from_version_label": "v1",
+          "to_version_label": "v2",
+          "from_sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+          "to_sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "size_delta": 179,
+          "diff_type": "text",
+          "lines_added": 16,
+          "lines_removed": 11,
+          "similarity": 0.7397,
+          "diff_lines": [
+            "--- older",
+            "+++ newer",
+            "@@ -3,4 +3,4 @@",
+            " authors: [Li Wei, Zhang Min]",
+            "-year: 2023",
+            "-date: 2023-11-20",
+            "+year: 2024",
+            "+date: 2024-05-12",
+            " project: Raman-X",
+            "@@ -8,8 +8,8 @@",
+            " doc_type: report",
+            "-version: v1",
+            "+version: v2",
+            " tags: [raman, spectroscopy, thin-film]",
+            "-doi: 10.5555/example.rx.2023.001",
+            "+doi: 10.5555/example.rx.2024.002",
+            " ---",
+            " ",
+            "-# Raman Spectroscopy Analysis Report (v1)",
+            "+# Raman Spectroscopy Analysis Report (v2)",
+            " ",
+            "@@ -17,4 +17,4 @@",
+            " ",
+            "-We measured Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser.",
+            "-Calibration standard SRM-2244 was used for wavenumber calibration.",
+            "+We measured Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser.",
+            "+Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration.",
+            " ",
+            "@@ -22,7 +22,12 @@",
+            " ",
+            "-Peak positions at 520 cm-1 and 960 cm-1 were observed in all samples.",
+            "-The film thickness estimate derived from the intensity ratio is 42 +/- 8 nm.",
+            "+Peak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed in all samples.",
+            "+The film thickness estimate derived from the intensity ratio is 55 +/- 6 nm.",
+            " ",
+            "-## Limitations",
+            "+## Response to review",
+            " ",
+            "-Only four samples were measured; no temperature-dependent measurements were performed.",
+            "+Two additional samples (RX-E, RX-F) were added and the peak fitting was repeated with",
+            "+Lorentzian profiles. Residuals are below 2 percent for all fitted peaks.",
+            "+",
+            "+## Data availability",
+            "+",
+            "+Raw spectra are available in raw_spectra_2024.csv."
+          ],
+          "diff_truncated": false,
+          "chars_older": 723,
+          "chars_newer": 902,
+          "content_identical_after_whitespace_normalization": false,
+          "changed": true
+        }
+      ],
+      "confidence": "medium",
+      "method": "diff_extractive",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "doc_id": "raman_report",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "snippet": "--- older | +++ newer | @@ -3,4 +3,4 @@ |  authors: [Li Wei, Zhang Min] | -year: 2023 | -date: 2023-11-20 | +year: 2024 | +date: 2024-05-12 |  project: Raman-X | @@ -8,8 +8,8 @@ |  doc_type: report | -version: v1 | +version: v2 |  tags: [raman, spectroscopy, thin-film] | -doi: 10.5555/example.rx.2023.001 | +doi: 10.5555/example.rx.2024.002 |  --- |   | -# Raman Spectroscopy Analysis Report (v1) | +# Raman Spectroscopy Analysis Report (v2) |   | @@ -17,4 +17,4 @@ |   | -We measured Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser. | -Calibration standard SRM-2244 was used for wavenumber calibration. | +We measured Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser. | +Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration. |   | @@ -22,7 +22,12 @@ |  ",
+          "locator": "diff 8c266329->7c35e2ce",
+          "source": "version_diff"
+        }
+      ],
+      "notes": [
+        "Extractive summary generated from the unified diff lines; refine with set-answer if a prose synthesis is desired."
+      ]
+    },
+    {
+      "question_id": "Q8",
+      "question": "How many logical documents are in this library?",
+      "question_type": "count",
+      "status": "answered",
+      "answer": "logical documents: 6 (breakdown: {\"input_files\": 12, \"unique_contents\": 10, \"logical_documents\": 6, \"total_versions\": 7, \"duplicate_alias_files\": 2, \"placed_files\": 7})",
+      "answer_value": {
+        "count": 6,
+        "label": "logical documents",
+        "breakdown": {
+          "input_files": 12,
+          "unique_contents": 10,
+          "logical_documents": 6,
+          "total_versions": 7,
+          "duplicate_alias_files": 2,
+          "placed_files": 7
+        }
+      },
+      "confidence": "high",
+      "method": "deterministic",
+      "needs_agent_synthesis": false,
+      "evidence": [
+        {
+          "snippet": "stats: logical documents = 6",
+          "locator": "result.stats",
+          "source": "stats"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "operations": [
+    {
+      "seq": 1,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "scan",
+      "status": "ok",
+      "detail": "12 files under 5 root(s)"
+    },
+    {
+      "seq": 2,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "parse_catalog",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\metadata\\metadata_catalog.csv",
+      "status": "ok",
+      "detail": "6 rows"
+    },
+    {
+      "seq": 3,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "parse_admin_notes",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+      "status": "ok",
+      "detail": "3 relation(s), 6 flag(s)"
+    },
+    {
+      "seq": 4,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "rebuild_index",
+      "status": "ok",
+      "detail": "6 entries compared, 2 missing, 1 hash mismatch"
+    },
+    {
+      "seq": 5,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "resolve_recovery",
+      "status": "ok",
+      "detail": "1 restored, 0 quarantined, 0 unmatched"
+    },
+    {
+      "seq": 6,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "copy",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+      "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+      "sha256_src": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "sha256_dst": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "seq": 7,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "copy",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+      "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\report\\Raman Spectroscopy Analysis Report.md",
+      "sha256_src": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "sha256_dst": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "seq": 8,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "copy",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+      "sha256_src": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "sha256_dst": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "seq": 9,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "copy",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+      "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+      "sha256_src": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "sha256_dst": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "seq": 10,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "copy",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+      "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+      "sha256_src": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "sha256_dst": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "seq": 11,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "copy",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+      "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+      "sha256_src": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "sha256_dst": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "seq": 12,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "copy",
+      "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+      "sha256_src": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "sha256_dst": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "seq": 13,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q1: latest"
+    },
+    {
+      "seq": 14,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q2: duplicate"
+    },
+    {
+      "seq": 15,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q3: author_year"
+    },
+    {
+      "seq": 16,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q4: hash"
+    },
+    {
+      "seq": 17,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q5: mention"
+    },
+    {
+      "seq": 18,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q6: missing"
+    },
+    {
+      "seq": 19,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q7: diff"
+    },
+    {
+      "seq": 20,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "answer_question",
+      "status": "answered",
+      "detail": "Q8: count"
+    },
+    {
+      "seq": 21,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "archive",
+      "status": "pending",
+      "detail": "building archive package"
+    },
+    {
+      "seq": 22,
+      "ts": "2026-12-17T04:42:07Z",
+      "op": "archive",
+      "status": "built",
+      "detail": "archive_sha256=68d58eed3cff0faf4e019cfc217df906eeda6b3c07e7faab9f94bdd7566b5fdb entries=21"
+    }
+  ],
+  "issues": {
+    "conflicts": [
+      {
+        "type": "metadata_conflict",
+        "file_id": "f003",
+        "file": "Raman-X/analysis_summary.txt",
+        "field": "year",
+        "chosen": 2023,
+        "chosen_source": "metadata_catalog.csv",
+        "candidates": [
+          {
+            "value": 2024,
+            "source": "analysis_summary.txt",
+            "method": "line_regex:year"
+          },
+          {
+            "value": 2023,
+            "source": "metadata_catalog.csv",
+            "method": "catalog"
+          }
+        ]
+      },
+      {
+        "type": "index_integrity_mismatch",
+        "entry_id": "e004",
+        "expected_path": "Raman-X/analysis_summary.txt",
+        "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+        "actual_path": "Raman-X/analysis_summary.txt",
+        "actual_sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+        "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d",
+        "resolution": "flagged; local file kept and marked unverified against the index"
+      }
+    ],
+    "warnings": [],
+    "errors": [
+      {
+        "type": "index_entry_missing",
+        "entry_id": "e005",
+        "expected_path": "Raman-X/missing_report.md",
+        "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+        "detail": "no matching file in the main library"
+      }
+    ]
+  },
+  "uncertainties": [
+    {
+      "type": "index_hash_mismatch_unresolved",
+      "entry_id": "e004",
+      "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+      "actual_sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "detail": "The index expected different content for Raman-X/analysis_summary.txt. It may be a newer version or a corrupted file; no recovery copy matched the expected hash."
+    }
+  ],
+  "sources": [
+    {
+      "file_id": "f001",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+      "rel_path": "version_notes.md",
+      "sha256": "9ab1642465209a0e6db82482e5e20e3e4337b9c1e7cf2ce91dad0c8901f3385d",
+      "size": 518,
+      "media_type": "markdown",
+      "role": "note",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f002",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\index\\library_index.json",
+      "rel_path": "library_index.json",
+      "sha256": "a0374a2def20f345a35bd6264ad3861b38a2b3cceb0a3e67a5482f55f2b164dd",
+      "size": 1049,
+      "media_type": "json",
+      "role": "index",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f003",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+      "rel_path": "Raman-X/analysis_summary.txt",
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "size": 500,
+      "media_type": "text",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f004",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+      "rel_path": "Raman-X/raman_report_v1.md",
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "size": 723,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f005",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+      "rel_path": "Raman-X/raman_report_v2 - Copy.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "size": 902,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f006",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "rel_path": "Raman-X/raman_report_v2.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "size": 902,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f007",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md",
+      "rel_path": "Raman-X/raman_report_v2_copy.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "size": 902,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f008",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+      "rel_path": "Raman-X/sample_prep_protocol.md",
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "size": 411,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f009",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+      "rel_path": "Raman-X/图注_figure captions (v1).txt",
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "size": 331,
+      "media_type": "text",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f010",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+      "rel_path": "Raman-X/实验记录_lab notebook [最终].md",
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "size": 415,
+      "media_type": "markdown",
+      "role": "document",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f011",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\metadata\\metadata_catalog.csv",
+      "rel_path": "metadata_catalog.csv",
+      "sha256": "4e8e3d06fac7eebbd372bf6029217642cf5e2b040df249d54e2999118608aec0",
+      "size": 1134,
+      "media_type": "csv",
+      "role": "catalog",
+      "zone": "main",
+      "readable": true
+    },
+    {
+      "file_id": "f012",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "rel_path": "raw_spectra_2024_trashed.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "size": 281,
+      "media_type": "csv",
+      "role": "recovery_candidate",
+      "zone": "recovery",
+      "readable": true
+    }
+  ],
+  "changes": [
+    {
+      "type": "place_copy",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+      "target": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "verified": true
+    },
+    {
+      "type": "place_copy",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+      "target": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "verified": true
+    },
+    {
+      "type": "place_copy",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "target": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "verified": true
+    },
+    {
+      "type": "place_copy",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+      "target": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md",
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "verified": true
+    },
+    {
+      "type": "place_copy",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+      "target": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt",
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "verified": true
+    },
+    {
+      "type": "place_copy",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+      "target": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "verified": true
+    },
+    {
+      "type": "recover_and_place",
+      "source": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "target": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "verified": true
+    },
+    {
+      "type": "rebuild_index",
+      "sources": [
+        "library_index.json"
+      ],
+      "entries": 7
+    }
+  ],
+  "stats": {
+    "input_files": 12,
+    "input_bytes": 8068,
+    "unique_contents": 10,
+    "documents": 6,
+    "total_versions": 7,
+    "versioned_docs": 1,
+    "duplicate_groups": 1,
+    "duplicate_alias_files": 2,
+    "duplicate_bytes_saved": 1804,
+    "recovered": 1,
+    "quarantined": 0,
+    "unmatched_recovery": 0,
+    "unresolved_missing": 2,
+    "metadata_fill": {
+      "title": {
+        "filled": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "authors": {
+        "filled": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "year": {
+        "filled": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "project": {
+        "filled": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "project_id": {
+        "filled": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "doc_id": {
+        "filled": 1,
+        "total": 6,
+        "rate": 0.167
+      },
+      "version_label": {
+        "filled": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "tags": {
+        "filled": 5,
+        "total": 6,
+        "rate": 0.833
+      },
+      "doi": {
+        "filled": 2,
+        "total": 6,
+        "rate": 0.333
+      }
+    },
+    "questions_total": 8,
+    "questions_unanswered": 0,
+    "placed_files": 7,
+    "placed_bytes": 3563,
+    "questions_pending_review": 0,
+    "operations": 22
+  },
+  "summary": "status=complete; documents=6; input_files=12; versions=7; duplicate_groups=1; recovered=1; quarantined=0; issues_errors=1; unanswered_questions=0",
+  "archive": {
+    "archive_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\archive\\research_archive_example-9doc-library-001.zip",
+    "archive_rel_path": "archive/research_archive_example-9doc-library-001.zip",
+    "archive_sha256": "68d58eed3cff0faf4e019cfc217df906eeda6b3c07e7faab9f94bdd7566b5fdb",
+    "archive_bytes": 47146,
+    "checksums_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\archive\\checksums.sha256",
+    "checksums_rel_path": "archive/checksums.sha256",
+    "manifest_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\archive\\archive_manifest.json",
+    "manifest_rel_path": "archive/archive_manifest.json",
+    "entry_count": 21,
+    "total_uncompressed_bytes": 308522,
+    "retention": "5 years after project close (example)",
+    "access_scope": "internal team (example)",
+    "verification": {
+      "verified": true,
+      "method": "sha256_rehash_of_zip_members",
+      "checked_at": "2026-12-17T04:42:07Z",
+      "entries_checked": 21,
+      "mismatches": [],
+      "errors": []
+    },
+    "enabled": true,
+    "status": "built"
+  },
+  "_contract": {
+    "source": [
+      "case.output_contract",
+      "case.output_contract.required_fields"
+    ],
+    "used_default": false,
+    "result_path": "/app/output/result.json",
+    "required_fields": [
+      "case_id",
+      "status",
+      "library",
+      "manifest",
+      "metadata",
+      "duplicates",
+      "versions",
+      "queries",
+      "recovery",
+      "index",
+      "issues",
+      "uncertainties",
+      "sources",
+      "changes",
+      "summary"
+    ],
+    "already_present": [
+      "case_id",
+      "status",
+      "library",
+      "manifest",
+      "metadata",
+      "duplicates",
+      "versions",
+      "queries",
+      "recovery",
+      "index",
+      "issues",
+      "uncertainties",
+      "sources",
+      "changes",
+      "summary"
+    ],
+    "auto_bound": {},
+    "unresolved_fields": [],
+    "notes": []
+  }
+}

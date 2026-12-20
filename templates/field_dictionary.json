@@ -1,0 +1,49 @@
+{
+  "_comment": "Field dictionary shared by metadata extraction, catalog joining and the manifest. Normalisation of catalog columns uses lower-case alphanumeric keys.",
+  "fields": {
+    "doc_id": {"type": "string", "description": "Stable logical document identifier (catalog id, labelled id line, or derived from the normalised file stem).", "synonyms": ["doc_id", "document_id", "docno", "id", "编号", "文档编号", "文件编号"]},
+    "title": {"type": "string", "description": "Document title.", "synonyms": ["title", "标题", "题目", "名称"]},
+    "authors": {"type": "list[string]", "description": "Author names, split on ; , 、 and \" and \".", "synonyms": ["authors", "author", "作者", "creators", "撰写人"]},
+    "year": {"type": "integer", "description": "Document year (1900-2099). Never derived from filesystem mtime.", "synonyms": ["year", "年份", "年度"]},
+    "date": {"type": "string", "description": "Document date as written (ISO preferred).", "synonyms": ["date", "日期", "published", "created", "发布日期"]},
+    "project": {"type": "string", "description": "Project / programme name.", "synonyms": ["project", "project_name", "项目", "课题", "program"]},
+    "project_id": {"type": "string", "description": "Grant or project number.", "synonyms": ["project_id", "grant", "grant_id", "项目编号", "课题编号", "基金编号"]},
+    "instrument": {"type": "string", "description": "Instrument / device type or model.", "synonyms": ["instrument", "device", "仪器", "设备", "model", "型号"]},
+    "doc_type": {"type": "string", "description": "Document or data type used by directory templates (report, data, protocol, analysis, notebook, figure, ...).", "synonyms": ["doc_type", "document_type", "data_type", "type", "资料类型", "数据类型", "类型"]},
+    "version_label": {"type": "string", "description": "Version label such as v1, v2, final, draft, revised.", "synonyms": ["version", "version_label", "ver", "revision", "版本", "版次"]},
+    "version_number": {"type": "number", "description": "Numeric version used for ordering (v10 > v2).", "synonyms": ["version_number", "version_no", "vnum"]},
+    "status": {"type": "string", "description": "active | obsolete | superseded (derived or from notes/catalog).", "synonyms": ["status", "state", "状态"]},
+    "is_latest": {"type": "boolean", "description": "Whether this content instance is the latest version of its document.", "synonyms": ["is_latest", "latest", "current", "是否最新"]},
+    "tags": {"type": "list[string]", "description": "Keywords/tags; merged across sources instead of conflicted.", "synonyms": ["tags", "keywords", "标签", "关键词"]},
+    "doi": {"type": "string", "description": "DOI if present.", "synonyms": ["doi"]},
+    "language": {"type": "string", "description": "Language code detected from content (zh/en).", "synonyms": ["language", "lang", "语言"]},
+    "notes": {"type": "string", "description": "Free-text note from catalog/notes.", "synonyms": ["notes", "note", "remark", "备注", "说明"]},
+    "media_type": {"type": "string", "description": "Detected media class (text, markdown, pdf, word, excel, slide, image, archive, json, csv, ...).", "synonyms": ["media_type", "mime", "type", "file_type", "格式"]},
+    "retention": {"type": "string", "description": "Retention period for archiving.", "synonyms": ["retention", "retention_period", "保存期限"]},
+    "access_scope": {"type": "string", "description": "Access / confidentiality scope for archiving.", "synonyms": ["access_scope", "permission", "权限范围", "密级"]},
+    "source": {"type": "string", "description": "Provenance / origin of the document.", "synonyms": ["source", "origin", "来源"]},
+    "supersedes": {"type": "string", "description": "Reference to the version this one replaces (catalog relation).", "synonyms": ["supersedes", "replaces", "previous_version", "取代"]},
+    "alias_of": {"type": "string", "description": "Reference to the canonical file this one duplicates.", "synonyms": ["alias_of", "same_as", "duplicate_of", "copy_of", "别名"]},
+    "group": {"type": "string", "description": "Logical document group id from the catalog.", "synonyms": ["group", "doc_group", "logical_id", "分组"]}
+  },
+  "source_priority": {
+    "note_override": 50,
+    "catalog": 40,
+    "front_matter": 35,
+    "content_regex": 30,
+    "filename": 20,
+    "mtime": 10
+  },
+  "confidence_levels": {
+    "high": "Explicit structured statement (front matter key, catalog column, labelled line, admin note with explicit relation).",
+    "medium": "Heuristic over explicit text (first heading as title, tags split, filename version/copy markers).",
+    "low": "Weak inference (year mentioned in prose, filename year/date hints)."
+  },
+  "provenance_record": {
+    "value": "the resolved value",
+    "source": "file name/path the value came from",
+    "locator": "row N, line N, front_matter.key, filename, char N, ...",
+    "method": "catalog | front_matter | line_regex:<field> | markdown_heading | filename_* | admin_note | content_year_regex | ...",
+    "confidence": "high | medium | low"
+  }
+}

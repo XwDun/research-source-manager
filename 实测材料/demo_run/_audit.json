@@ -1,0 +1,204 @@
+{
+  "case_id": "example-9doc-library-001",
+  "inventory_stats": {
+    "file_count": 12,
+    "readable_count": 12,
+    "unreadable_count": 0,
+    "total_bytes": 8068,
+    "empty_file_count": 0,
+    "empty_dir_count": 1,
+    "by_media": {
+      "markdown": 7,
+      "json": 1,
+      "text": 2,
+      "csv": 2
+    },
+    "by_role": {
+      "note": 1,
+      "document": 10,
+      "recovery_candidate": 1
+    },
+    "by_zone": {
+      "main": 11,
+      "recovery": 1
+    }
+  },
+  "input_roots": [
+    "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin",
+    "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\index",
+    "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library",
+    "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\metadata",
+    "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash"
+  ],
+  "config": {
+    "library_subdir": "library",
+    "quarantine_subdir": "quarantine",
+    "mode": "copy",
+    "directory_template": "{project}/{year}/{doc_type}",
+    "filename_template": "{safe_stem}{version_suffix}{ext}",
+    "fallbacks": {
+      "project": "unassigned",
+      "project_id": "unassigned",
+      "year": "undated",
+      "doc_type": "general",
+      "collection": "general",
+      "authors": "unknown-author"
+    },
+    "doc_type_map": {},
+    "place_duplicates": false,
+    "copy_supporting": false,
+    "similarity_threshold": 0.86,
+    "similarity_threshold_short": 0.93,
+    "quarantine_on_index_hash_mismatch": false,
+    "archive": true,
+    "max_top_k": 5,
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question": "Which version of the Raman Spectroscopy Analysis Report is the latest and should be cited?",
+        "type_hint": null,
+        "expected_target": null,
+        "source": "case.json"
+      },
+      {
+        "question_id": "Q2",
+        "question": "Which files are exact duplicates (identical content) of raman_report_v2.md?",
+        "type_hint": null,
+        "expected_target": null,
+        "source": "case.json"
+      },
+      {
+        "question_id": "Q3",
+        "question": "Who are the authors of the Raman Spectroscopy Analysis Report and in which year was the latest version produced?",
+        "type_hint": null,
+        "expected_target": null,
+        "source": "case.json"
+      },
+      {
+        "question_id": "Q4",
+        "question": "What is the SHA-256 hash of raw_spectra_2024.csv?",
+        "type_hint": null,
+        "expected_target": null,
+        "source": "case.json"
+      },
+      {
+        "question_id": "Q5",
+        "question": "Which documents mention calibration standard SRM-2244?",
+        "type_hint": null,
+        "expected_target": null,
+        "source": "case.json"
+      },
+      {
+        "question_id": "Q6",
+        "question": "Which index entries are missing or have a hash mismatch, and were they recovered?",
+        "type_hint": null,
+        "expected_target": null,
+        "source": "case.json"
+      },
+      {
+        "question_id": "Q7",
+        "question": "What changed between version 1 and version 2 of the Raman report?",
+        "type_hint": null,
+        "expected_target": null,
+        "source": "case.json"
+      },
+      {
+        "question_id": "Q8",
+        "question": "How many logical documents are in this library?",
+        "type_hint": "count",
+        "expected_target": null,
+        "source": "case.json"
+      }
+    ],
+    "retention": "5 years after project close (example)",
+    "access_scope": "internal team (example)"
+  },
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "Which version of the Raman Spectroscopy Analysis Report is the latest and should be cited?",
+      "type_hint": null,
+      "expected_target": null,
+      "source": "case.json"
+    },
+    {
+      "question_id": "Q2",
+      "question": "Which files are exact duplicates (identical content) of raman_report_v2.md?",
+      "type_hint": null,
+      "expected_target": null,
+      "source": "case.json"
+    },
+    {
+      "question_id": "Q3",
+      "question": "Who are the authors of the Raman Spectroscopy Analysis Report and in which year was the latest version produced?",
+      "type_hint": null,
+      "expected_target": null,
+      "source": "case.json"
+    },
+    {
+      "question_id": "Q4",
+      "question": "What is the SHA-256 hash of raw_spectra_2024.csv?",
+      "type_hint": null,
+      "expected_target": null,
+      "source": "case.json"
+    },
+    {
+      "question_id": "Q5",
+      "question": "Which documents mention calibration standard SRM-2244?",
+      "type_hint": null,
+      "expected_target": null,
+      "source": "case.json"
+    },
+    {
+      "question_id": "Q6",
+      "question": "Which index entries are missing or have a hash mismatch, and were they recovered?",
+      "type_hint": null,
+      "expected_target": null,
+      "source": "case.json"
+    },
+    {
+      "question_id": "Q7",
+      "question": "What changed between version 1 and version 2 of the Raman report?",
+      "type_hint": null,
+      "expected_target": null,
+      "source": "case.json"
+    },
+    {
+      "question_id": "Q8",
+      "question": "How many logical documents are in this library?",
+      "type_hint": "count",
+      "expected_target": null,
+      "source": "case.json"
+    }
+  ],
+  "contract": {
+    "source": [
+      "case.output_contract",
+      "case.output_contract.required_fields"
+    ],
+    "used_default": false,
+    "required_fields": [
+      "case_id",
+      "status",
+      "library",
+      "manifest",
+      "metadata",
+      "duplicates",
+      "versions",
+      "queries",
+      "recovery",
+      "index",
+      "issues",
+      "uncertainties",
+      "sources",
+      "changes",
+      "summary"
+    ],
+    "optional_fields": [],
+    "field_specs": {},
+    "result_path": "/app/output/result.json",
+    "output_files": [],
+    "notes": []
+  },
+  "generated_at": "2026-12-17T04:42:07Z"
+}

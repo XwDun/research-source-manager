@@ -1,0 +1,24 @@
+$ python3 tests/baseline_naive.py
+
+| Metric | Base agent (naive) | With rsm skill |
+|---|---|---|
+| manifest_coverage | 0.0 | 1.0 |
+| placed_hash_verified | 0.0 | 1.0 |
+| duplicate_f1 | 0.0 | 1.0 |
+| version_order_correct | 0.0 | 1.0 |
+| latest_version_correct | 1.0 | 1.0 |
+| metadata_accuracy | 0.0 | 1.0 |
+| metadata_provenance_rate | 0.0 | 1.0 |
+| recovered_by_hash | 0.0 | 1.0 |
+| index_rebuild_correct | 0.0 | 1.0 |
+| archive_verified | 0.0 | 1.0 |
+| contract_fields_satisfied | 7/15 | 15/15 |
+| qa_correct | 0/8 | 8/8 |
+| qa_correct_count | 0 | 8 |
+| issues_flagged | 0 | 4 |
+| unique_contents_copied | 7/7 | 7/7 |
+| v10_trap_correct | False | True |
+
+Baseline raw result: {"silent_overwrites": 0, "unique_contents_copied": "7/7"}
+
+[exit code 0]  # 注意：基线为确定性朴素脚本，不是 LLM Agent 裸跑；同一合成夹具、同一判分函数

@@ -1,0 +1,44 @@
+{
+  "recovered": [
+    {
+      "file_id": "f012",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+      "rel_path": "raw_spectra_2024_trashed.csv",
+      "name": "raw_spectra_2024_trashed.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "size": 281,
+      "zone": "recovery",
+      "match_type": "expected_hash_match",
+      "matched_entry_id": "e003",
+      "matched_file_id": null,
+      "action": "restore",
+      "reason": "sha256 matches index entry e003 that was missing on disk",
+      "verified": true,
+      "expected_path": "Raman-X/raw_spectra_2024.csv"
+    }
+  ],
+  "quarantined": [],
+  "unmatched": [],
+  "ignored_duplicates": [],
+  "unresolved_missing": [
+    {
+      "entry_id": "e004",
+      "expected_path": "Raman-X/analysis_summary.txt",
+      "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+      "status": "hash_mismatch",
+      "matched_file_id": "f003",
+      "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d"
+    },
+    {
+      "entry_id": "e005",
+      "expected_path": "Raman-X/missing_report.md",
+      "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+      "status": "missing",
+      "matched_file_id": null,
+      "note": "no matching file in the main library"
+    }
+  ],
+  "recovery_dirs": [
+    "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash"
+  ]
+}

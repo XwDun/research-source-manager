@@ -1,0 +1,11 @@
+Title: Figure Captions for Raman-X Report
+Authors: Li Wei
+Year: 2024
+Project: Raman-X
+Project ID: RX-2023-014
+Doc Type: figure
+Version: v1
+
+Figure 1. Raman spectra of samples RX-A to RX-F (raw data: raw_spectra_2024.csv).
+Figure 2. Lorentzian peak fits for the 520 cm-1 peak.
+Figure 3. Film thickness versus annealing temperature.

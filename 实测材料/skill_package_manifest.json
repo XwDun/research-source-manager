@@ -1,0 +1,214 @@
+{
+  "package": "research-source-manager",
+  "version": "1.1.0",
+  "attempt_id": 167494,
+  "files": 41,
+  "total_bytes": 538716,
+  "entries": [
+    {
+      "path": "README.md",
+      "bytes": 7086,
+      "sha256": "1c09b8ef9b58ebe9b94c6b5f08821480ccda821e6cc637adbaef2430abc725a7"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 19494,
+      "sha256": "f478e79c65b380c281bade8a14cfaef540c38bb7883245b67c633006f27ff0c4"
+    },
+    {
+      "path": "SUBMISSION.md",
+      "bytes": 16005,
+      "sha256": "7c6bf8ac57eb9129323b14c40395b52a531fe6e58364b0153a90d51ca808129d"
+    },
+    {
+      "path": "examples/minimal_case/EXAMPLE_OUTPUT.md",
+      "bytes": 15508,
+      "sha256": "e3b1fb1f2f055b2724cda92b5a5593d368fd3ab262633b5d3b5cb3fcc824b0c1"
+    },
+    {
+      "path": "examples/minimal_case/README.md",
+      "bytes": 870,
+      "sha256": "807d12c9d8a3f50fd248bd7ada31e7cdedbe4bfab7ca85dce139597a01192afe"
+    },
+    {
+      "path": "examples/minimal_case/admin/version_notes.md",
+      "bytes": 518,
+      "sha256": "9ab1642465209a0e6db82482e5e20e3e4337b9c1e7cf2ce91dad0c8901f3385d"
+    },
+    {
+      "path": "examples/minimal_case/case.json",
+      "bytes": 2057,
+      "sha256": "f7c7078101bb204de9fd77239daaa1a7437f8996dc8d4481d977811adfeea930"
+    },
+    {
+      "path": "examples/minimal_case/index/library_index.json",
+      "bytes": 1049,
+      "sha256": "a0374a2def20f345a35bd6264ad3861b38a2b3cceb0a3e67a5482f55f2b164dd"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/analysis_summary.txt",
+      "bytes": 500,
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/raman_report_v1.md",
+      "bytes": 723,
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/raman_report_v2 - Copy.md",
+      "bytes": 902,
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/raman_report_v2.md",
+      "bytes": 902,
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/raman_report_v2_copy.md",
+      "bytes": 902,
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/sample_prep_protocol.md",
+      "bytes": 411,
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/图注_figure captions (v1).txt",
+      "bytes": 331,
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb"
+    },
+    {
+      "path": "examples/minimal_case/library/Raman-X/实验记录_lab notebook [最终].md",
+      "bytes": 415,
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f"
+    },
+    {
+      "path": "examples/minimal_case/metadata/metadata_catalog.csv",
+      "bytes": 1134,
+      "sha256": "4e8e3d06fac7eebbd372bf6029217642cf5e2b040df249d54e2999118608aec0"
+    },
+    {
+      "path": "examples/minimal_case/task.md",
+      "bytes": 1643,
+      "sha256": "f29a4e6a1982e9da1860295c2865578b7268c0a40c5ea9859a30fd2af1d005c1"
+    },
+    {
+      "path": "examples/minimal_case/trash/raw_spectra_2024_trashed.csv",
+      "bytes": 281,
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2"
+    },
+    {
+      "path": "references/EXAMPLES.md",
+      "bytes": 5934,
+      "sha256": "2e6ee2f6177bba11d90f47d72bf83dee3b0242885fab8fa82a6795f747eae7c8"
+    },
+    {
+      "path": "references/FAILURE_PLAYBOOK.md",
+      "bytes": 7001,
+      "sha256": "e163fc264315d3737ce9bd08891a2fb93f67ecd25f3c34c947a62aa8f1d52372"
+    },
+    {
+      "path": "references/FIELD_DICTIONARY.md",
+      "bytes": 5077,
+      "sha256": "8d2461305c65df9b81caf28b9ca847f516d0bdb35b5e82310cfef952bd210b1b"
+    },
+    {
+      "path": "references/OUTPUT_SCHEMA.md",
+      "bytes": 10513,
+      "sha256": "729abc7840f6a3b7ea834cc3e41f46661e55defd0fc8f7e28e6e71e8321e5d3b"
+    },
+    {
+      "path": "references/WORKFLOW.md",
+      "bytes": 14718,
+      "sha256": "5babb3be61188898a34af88221eaa06402e28c7390a0956ad41ef8e0cd81e329"
+    },
+    {
+      "path": "scripts/rsm.py",
+      "bytes": 15551,
+      "sha256": "6bf2a7aa67cef6626782fb7e40e3c2ac766f4a07ae4922977fe5d0f5a5623fa3"
+    },
+    {
+      "path": "scripts/rsmlib/__init__.py",
+      "bytes": 39,
+      "sha256": "fb2c4de9f6d8fb192941e8dbfde999e8f5971638807423100706da054c4787c1"
+    },
+    {
+      "path": "scripts/rsmlib/analyze.py",
+      "bytes": 67969,
+      "sha256": "c23336c45fb543f920d58fbe7328c54d08c4715776be2b9e10b7ccddc06495b4"
+    },
+    {
+      "path": "scripts/rsmlib/archive.py",
+      "bytes": 8432,
+      "sha256": "f85f4d93d1e48a2087482be389b2a672adffef6e5d001e29808748b064f56e94"
+    },
+    {
+      "path": "scripts/rsmlib/contract.py",
+      "bytes": 20250,
+      "sha256": "120dd28f08c5d3831cb93d915fcf3cd105010f5c04b72e20997c0ac3d255af71"
+    },
+    {
+      "path": "scripts/rsmlib/extract.py",
+      "bytes": 40916,
+      "sha256": "228e409aadb2c08a0af11a6d0112ab8cdbb2619a29049c700738890f777c9d8f"
+    },
+    {
+      "path": "scripts/rsmlib/inventory.py",
+      "bytes": 12174,
+      "sha256": "d0add6f645a9a6fbb78f5a3b55c7ce67d41c2736476901cffe1ddb04cc47ebc7"
+    },
+    {
+      "path": "scripts/rsmlib/organize.py",
+      "bytes": 23975,
+      "sha256": "239dd6a06e9f254c3f490af1042720364d988c00908816a18965722443645674"
+    },
+    {
+      "path": "scripts/rsmlib/pipeline.py",
+      "bytes": 72274,
+      "sha256": "22cf416bd441ccb913bdbcc606f0f5ce7226e891f1322b66db76589fa7c9f0b3"
+    },
+    {
+      "path": "scripts/rsmlib/recover.py",
+      "bytes": 21039,
+      "sha256": "3cc49b042f0b55c9a71bb354ca1ef82a75c1ae82f6b39b79cfdda5f3b9db6f8f"
+    },
+    {
+      "path": "scripts/rsmlib/search.py",
+      "bytes": 62614,
+      "sha256": "8de465c4fa79c5a49524e8d18a86bb9bbd1e69f59199111f8903245a30447200"
+    },
+    {
+      "path": "scripts/rsmlib/util.py",
+      "bytes": 11482,
+      "sha256": "c2d1a3f5e1005f98c5fb9d554bef0b7eb4523d2d8b1f223b0c387f2642e4796b"
+    },
+    {
+      "path": "templates/config.default.json",
+      "bytes": 1214,
+      "sha256": "1e36adb4e06190169a407c0841d3d8c04feff06c03eae1bc62ab103c4febf563"
+    },
+    {
+      "path": "templates/field_dictionary.json",
+      "bytes": 5154,
+      "sha256": "81d7ab26ed4027041efe13fb2189d536a8b7e42ee03f31e2842e2b7e744533b2"
+    },
+    {
+      "path": "templates/version_note_patterns.json",
+      "bytes": 2570,
+      "sha256": "c13871d60f7f629cb07772936129e0306df6a05045dd20048af4c3296c132f4d"
+    },
+    {
+      "path": "tests/baseline_naive.py",
+      "bytes": 18210,
+      "sha256": "17ee92fb812b8671a545fc5c9930ebe0ecf639d6772a539f5572eff50149335b"
+    },
+    {
+      "path": "tests/self_test.py",
+      "bytes": 40879,
+      "sha256": "06d2b6c1b604b3f6ae7bd64e47141b678d156b0981137fe84838dc61dd7b9fd8"
+    }
+  ]
+}

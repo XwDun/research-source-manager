@@ -1,0 +1,53 @@
+{
+  "groups": [
+    {
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "size": 902,
+      "count": 3,
+      "primary_file_id": "f006",
+      "primary_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+      "primary_rel_path": "Raman-X/raman_report_v2.md",
+      "alias_file_ids": [
+        "f005",
+        "f007"
+      ],
+      "alias_paths": [
+        "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+        "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md"
+      ],
+      "members": [
+        {
+          "file_id": "f006",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "Raman-X/raman_report_v2.md",
+          "zone": "main",
+          "anomalies": []
+        },
+        {
+          "file_id": "f005",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+          "rel_path": "Raman-X/raman_report_v2 - Copy.md",
+          "zone": "main",
+          "anomalies": [
+            "copy_marker"
+          ]
+        },
+        {
+          "file_id": "f007",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md",
+          "rel_path": "Raman-X/raman_report_v2_copy.md",
+          "zone": "main",
+          "anomalies": [
+            "copy_marker"
+          ]
+        }
+      ],
+      "reason": "identical_sha256"
+    }
+  ],
+  "stats": {
+    "groups": 1,
+    "alias_files": 2,
+    "bytes_saved": 1804
+  }
+}

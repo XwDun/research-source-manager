@@ -1,0 +1,186 @@
+[
+  {
+    "seq": 1,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "scan",
+    "status": "ok",
+    "detail": "12 files under 5 root(s)"
+  },
+  {
+    "seq": 2,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "parse_catalog",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\metadata\\metadata_catalog.csv",
+    "status": "ok",
+    "detail": "6 rows"
+  },
+  {
+    "seq": 3,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "parse_admin_notes",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\admin\\version_notes.md",
+    "status": "ok",
+    "detail": "3 relation(s), 6 flag(s)"
+  },
+  {
+    "seq": 4,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "rebuild_index",
+    "status": "ok",
+    "detail": "6 entries compared, 2 missing, 1 hash mismatch"
+  },
+  {
+    "seq": 5,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "resolve_recovery",
+    "status": "ok",
+    "detail": "1 restored, 0 quarantined, 0 unmatched"
+  },
+  {
+    "seq": 6,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "copy",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+    "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+    "sha256_src": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+    "sha256_dst": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+    "status": "ok",
+    "verified": true
+  },
+  {
+    "seq": 7,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "copy",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+    "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\report\\Raman Spectroscopy Analysis Report.md",
+    "sha256_src": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+    "sha256_dst": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+    "status": "ok",
+    "verified": true
+  },
+  {
+    "seq": 8,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "copy",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+    "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+    "sha256_src": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+    "sha256_dst": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+    "status": "ok",
+    "verified": true
+  },
+  {
+    "seq": 9,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "copy",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+    "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+    "sha256_src": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+    "sha256_dst": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+    "status": "ok",
+    "verified": true
+  },
+  {
+    "seq": 10,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "copy",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+    "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+    "sha256_src": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+    "sha256_dst": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+    "status": "ok",
+    "verified": true
+  },
+  {
+    "seq": 11,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "copy",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+    "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+    "sha256_src": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+    "sha256_dst": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+    "status": "ok",
+    "verified": true
+  },
+  {
+    "seq": 12,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "copy",
+    "src": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+    "dst": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+    "sha256_src": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+    "sha256_dst": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+    "status": "ok",
+    "verified": true
+  },
+  {
+    "seq": 13,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q1: latest"
+  },
+  {
+    "seq": 14,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q2: duplicate"
+  },
+  {
+    "seq": 15,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q3: author_year"
+  },
+  {
+    "seq": 16,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q4: hash"
+  },
+  {
+    "seq": 17,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q5: mention"
+  },
+  {
+    "seq": 18,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q6: missing"
+  },
+  {
+    "seq": 19,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q7: diff"
+  },
+  {
+    "seq": 20,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "answer_question",
+    "status": "answered",
+    "detail": "Q8: count"
+  },
+  {
+    "seq": 21,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "archive",
+    "status": "pending",
+    "detail": "building archive package"
+  },
+  {
+    "seq": 22,
+    "ts": "2026-12-17T04:42:07Z",
+    "op": "archive",
+    "status": "built",
+    "detail": "archive_sha256=68d58eed3cff0faf4e019cfc217df906eeda6b3c07e7faab9f94bdd7566b5fdb entries=21"
+  }
+]

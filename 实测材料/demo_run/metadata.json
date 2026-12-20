@@ -1,0 +1,795 @@
+[
+  {
+    "doc_id": "RX-AN-002",
+    "title": "Analysis Summary and Peak Fitting",
+    "display_name": "analysis_summary",
+    "fields": {
+      "abstract": "Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration standard SRM-2244 was used as a reference for the 520 cm-1 peak. Residuals are below 2% for all fitted peaks.",
+      "authors": [
+        "Li Wei",
+        "Chen Hao"
+      ],
+      "doc_id": "RX-AN-002",
+      "doc_type": "analysis",
+      "doi": "10.5555/example.rx.2024.007",
+      "is_latest": true,
+      "language": "en",
+      "notes": "catalog year intentionally conflicts with document content (2024) to demonstrate conflict handling",
+      "project": "Raman-X",
+      "project_id": "RX-2023-014",
+      "status": "active",
+      "tags": [
+        "peak fitting",
+        "Lorentzian",
+        "calibration",
+        "SRM-2244"
+      ],
+      "title": "Analysis Summary and Peak Fitting",
+      "version_label": "v1.0",
+      "year": 2023
+    },
+    "provenance": {
+      "abstract": {
+        "source": "analysis_summary.txt",
+        "locator": "line 12",
+        "method": "section:abstract",
+        "confidence": "medium"
+      },
+      "authors": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "doc_id": {
+        "source": "analysis_summary.txt",
+        "locator": "line 7",
+        "method": "line_regex:doc_id",
+        "confidence": "high"
+      },
+      "doc_type": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "doi": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "is_latest": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "language": {
+        "source": "analysis_summary.txt",
+        "locator": "char 0-4000",
+        "method": "language_heuristic",
+        "confidence": "medium"
+      },
+      "notes": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project_id": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "status": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "tags": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "merged_tags:catalog",
+        "confidence": "high"
+      },
+      "title": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "version_label": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "year": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 4 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      }
+    },
+    "conflicts": [
+      {
+        "field": "year",
+        "chosen": 2023,
+        "candidates": [
+          {
+            "value": 2024,
+            "source": "analysis_summary.txt",
+            "locator": "line 3",
+            "method": "line_regex:year",
+            "confidence": "high",
+            "priority": 0
+          },
+          {
+            "value": 2023,
+            "source": "metadata_catalog.csv",
+            "locator": "row 4 (metadata_catalog.csv)",
+            "method": "catalog",
+            "confidence": "high",
+            "priority": 40
+          }
+        ]
+      }
+    ],
+    "instances": [
+      {
+        "content_id": "c-b12f4ca9a602",
+        "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+        "version_label": "v1.0",
+        "is_latest": true,
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+        "rel_path": "Raman-X/analysis_summary.txt"
+      }
+    ],
+    "version_count": 1,
+    "latest_content_id": "c-b12f4ca9a602",
+    "latest_sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+    "files": [
+      {
+        "file_id": "f003",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\analysis_summary.txt",
+        "rel_path": "Raman-X/analysis_summary.txt",
+        "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a"
+      }
+    ]
+  },
+  {
+    "doc_id": "raman_report",
+    "title": "Raman Spectroscopy Analysis Report",
+    "display_name": "raman_report_v2",
+    "fields": {
+      "authors": [
+        "Li Wei",
+        "Zhang Min"
+      ],
+      "date": "2024-05-12",
+      "doc_type": "report",
+      "doi": "10.5555/example.rx.2024.002",
+      "is_latest": true,
+      "language": "en",
+      "notes": "revised edition",
+      "project": "Raman-X",
+      "project_id": "RX-2023-014",
+      "status": "active",
+      "tags": [
+        "raman",
+        "spectroscopy",
+        "thin-film"
+      ],
+      "title": "Raman Spectroscopy Analysis Report",
+      "version_label": "v2",
+      "version_number": 2.0,
+      "year": 2024
+    },
+    "provenance": {
+      "authors": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "date": {
+        "source": "raman_report_v2.md",
+        "locator": "front_matter.date",
+        "method": "front_matter",
+        "confidence": "high"
+      },
+      "doc_type": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "doi": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "is_latest": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "language": {
+        "source": "raman_report_v2.md",
+        "locator": "char 0-4000",
+        "method": "language_heuristic",
+        "confidence": "medium"
+      },
+      "notes": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project_id": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "status": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "tags": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "merged_tags:catalog",
+        "confidence": "high"
+      },
+      "title": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "version_label": {
+        "source": "version_notes.md",
+        "locator": "line 3 (version_notes.md)",
+        "method": "admin_note",
+        "confidence": "high"
+      },
+      "version_number": {
+        "source": "version_notes.md",
+        "locator": "line 3 (version_notes.md)",
+        "method": "admin_note",
+        "confidence": "high"
+      },
+      "year": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      }
+    },
+    "conflicts": [],
+    "instances": [
+      {
+        "content_id": "c-8c266329d297",
+        "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+        "version_label": "v1",
+        "is_latest": false,
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+        "rel_path": "Raman-X/raman_report_v1.md"
+      },
+      {
+        "content_id": "c-7c35e2ce0de1",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "version_label": "v2",
+        "is_latest": true,
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+        "rel_path": "Raman-X/raman_report_v2.md"
+      }
+    ],
+    "version_count": 2,
+    "latest_content_id": "c-7c35e2ce0de1",
+    "latest_sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+    "files": [
+      {
+        "file_id": "f004",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v1.md",
+        "rel_path": "Raman-X/raman_report_v1.md",
+        "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0"
+      },
+      {
+        "file_id": "f005",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2 - Copy.md",
+        "rel_path": "Raman-X/raman_report_v2 - Copy.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+      },
+      {
+        "file_id": "f006",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+        "rel_path": "Raman-X/raman_report_v2.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+      },
+      {
+        "file_id": "f007",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2_copy.md",
+        "rel_path": "Raman-X/raman_report_v2_copy.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c"
+      }
+    ]
+  },
+  {
+    "doc_id": "sample_prep_protocol",
+    "title": "Thin-film Sample Preparation Protocol",
+    "display_name": "sample_prep_protocol",
+    "fields": {
+      "authors": [
+        "Zhang Min"
+      ],
+      "doc_type": "protocol",
+      "is_latest": true,
+      "language": "en",
+      "project": "Raman-X",
+      "project_id": "RX-2023-014",
+      "status": "active",
+      "tags": [
+        "protocol",
+        "spin-coating"
+      ],
+      "title": "Thin-film Sample Preparation Protocol",
+      "version_label": "v1",
+      "year": 2023
+    },
+    "provenance": {
+      "authors": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "doc_type": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "is_latest": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "language": {
+        "source": "sample_prep_protocol.md",
+        "locator": "char 0-4000",
+        "method": "language_heuristic",
+        "confidence": "medium"
+      },
+      "project": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project_id": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "status": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "tags": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "merged_tags:catalog",
+        "confidence": "high"
+      },
+      "title": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "version_label": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "year": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 5 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      }
+    },
+    "conflicts": [],
+    "instances": [
+      {
+        "content_id": "c-99e75072a4b9",
+        "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+        "version_label": "v1",
+        "is_latest": true,
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+        "rel_path": "Raman-X/sample_prep_protocol.md"
+      }
+    ],
+    "version_count": 1,
+    "latest_content_id": "c-99e75072a4b9",
+    "latest_sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+    "files": [
+      {
+        "file_id": "f008",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\sample_prep_protocol.md",
+        "rel_path": "Raman-X/sample_prep_protocol.md",
+        "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f"
+      }
+    ]
+  },
+  {
+    "doc_id": "图注_figurecaptions",
+    "title": "Figure Captions for Raman-X Report",
+    "display_name": "图注_figure captions (v1)",
+    "fields": {
+      "authors": [
+        "Li Wei"
+      ],
+      "doc_type": "figure",
+      "is_latest": true,
+      "language": "en",
+      "project": "Raman-X",
+      "project_id": "RX-2023-014",
+      "status": "active",
+      "title": "Figure Captions for Raman-X Report",
+      "version_label": "v1",
+      "year": 2024
+    },
+    "provenance": {
+      "authors": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "line 2",
+        "method": "line_regex:authors",
+        "confidence": "high"
+      },
+      "doc_type": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "line 6",
+        "method": "line_regex:doc_type",
+        "confidence": "high"
+      },
+      "is_latest": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "language": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "char 0-4000",
+        "method": "language_heuristic",
+        "confidence": "medium"
+      },
+      "project": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "line 4",
+        "method": "line_regex:project",
+        "confidence": "high"
+      },
+      "project_id": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "line 5",
+        "method": "line_regex:project_id",
+        "confidence": "high"
+      },
+      "status": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "title": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "line 1",
+        "method": "line_regex:title",
+        "confidence": "high"
+      },
+      "version_label": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "filename",
+        "method": "filename_version_regex",
+        "confidence": "medium"
+      },
+      "year": {
+        "source": "图注_figure captions (v1).txt",
+        "locator": "line 3",
+        "method": "line_regex:year",
+        "confidence": "high"
+      }
+    },
+    "conflicts": [],
+    "instances": [
+      {
+        "content_id": "c-6c833e061852",
+        "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+        "version_label": "v1",
+        "is_latest": true,
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+        "rel_path": "Raman-X/图注_figure captions (v1).txt"
+      }
+    ],
+    "version_count": 1,
+    "latest_content_id": "c-6c833e061852",
+    "latest_sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+    "files": [
+      {
+        "file_id": "f009",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\图注_figure captions (v1).txt",
+        "rel_path": "Raman-X/图注_figure captions (v1).txt",
+        "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb"
+      }
+    ]
+  },
+  {
+    "doc_id": "实验记录_labnotebook最终",
+    "title": "实验记录 Lab Notebook Excerpt",
+    "display_name": "实验记录_lab notebook [最终]",
+    "fields": {
+      "authors": [
+        "Chen Hao"
+      ],
+      "doc_type": "notebook",
+      "is_latest": true,
+      "language": "en",
+      "project": "Raman-X",
+      "project_id": "RX-2023-014",
+      "status": "active",
+      "tags": [
+        "实验记录",
+        "SRM-2244",
+        "拉曼"
+      ],
+      "title": "实验记录 Lab Notebook Excerpt",
+      "version_label": "final",
+      "year": 2024
+    },
+    "provenance": {
+      "authors": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "doc_type": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "is_latest": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "language": {
+        "source": "实验记录_lab notebook [最终].md",
+        "locator": "char 0-4000",
+        "method": "language_heuristic",
+        "confidence": "medium"
+      },
+      "project": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project_id": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "status": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "tags": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "merged_tags:catalog",
+        "confidence": "high"
+      },
+      "title": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "version_label": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "year": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 6 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      }
+    },
+    "conflicts": [],
+    "instances": [
+      {
+        "content_id": "c-68ca85a6ba80",
+        "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+        "version_label": "final",
+        "is_latest": true,
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+        "rel_path": "Raman-X/实验记录_lab notebook [最终].md"
+      }
+    ],
+    "version_count": 1,
+    "latest_content_id": "c-68ca85a6ba80",
+    "latest_sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+    "files": [
+      {
+        "file_id": "f010",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\实验记录_lab notebook [最终].md",
+        "rel_path": "Raman-X/实验记录_lab notebook [最终].md",
+        "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f"
+      }
+    ]
+  },
+  {
+    "doc_id": "raw_spectra_2024_trashed",
+    "title": "Raw Raman Spectra 2024",
+    "display_name": "raw_spectra_2024_trashed",
+    "fields": {
+      "authors": [
+        "Li Wei"
+      ],
+      "doc_type": "data",
+      "is_latest": true,
+      "language": "en",
+      "notes": "532 nm excitation",
+      "project": "Raman-X",
+      "project_id": "RX-2023-014",
+      "status": "active",
+      "tags": [
+        "raw data",
+        "spectra"
+      ],
+      "title": "Raw Raman Spectra 2024",
+      "version_label": "v1",
+      "year": 2024,
+      "year_from_filename": 2024
+    },
+    "provenance": {
+      "authors": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "doc_type": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "is_latest": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "language": {
+        "source": "raw_spectra_2024_trashed.csv",
+        "locator": "char 0-4000",
+        "method": "language_heuristic",
+        "confidence": "medium"
+      },
+      "notes": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "project_id": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "status": {
+        "source": "derived",
+        "locator": "versions.latest",
+        "method": "derived_from_version_chain",
+        "confidence": "high"
+      },
+      "tags": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "title": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "version_label": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "year": {
+        "source": "metadata_catalog.csv",
+        "locator": "row 3 (metadata_catalog.csv)",
+        "method": "catalog",
+        "confidence": "high"
+      },
+      "year_from_filename": {
+        "source": "raw_spectra_2024_trashed.csv",
+        "locator": "filename",
+        "method": "filename_year_regex",
+        "confidence": "low"
+      }
+    },
+    "conflicts": [],
+    "instances": [
+      {
+        "content_id": "c-0e3807924864",
+        "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+        "version_label": "v1",
+        "is_latest": true,
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+        "rel_path": "raw_spectra_2024_trashed.csv"
+      }
+    ],
+    "version_count": 1,
+    "latest_content_id": "c-0e3807924864",
+    "latest_sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+    "files": [
+      {
+        "file_id": "f012",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\trash\\raw_spectra_2024_trashed.csv",
+        "rel_path": "raw_spectra_2024_trashed.csv",
+        "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+Title: Analysis Summary and Peak Fitting
+Authors: Li Wei; Chen Hao
+Year: 2024
+Date: 2024-05-20
+Project: Raman-X
+Project ID: RX-2023-014
+Document ID: RX-AN-002
+Doc Type: analysis
+Version: v1.0
+Keywords: peak fitting, Lorentzian, calibration, SRM-2244
+DOI: 10.5555/example.rx.2024.007
+
+Summary
+Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F.
+The calibration standard SRM-2244 was used as a reference for the 520 cm-1 peak.
+Residuals are below 2% for all fitted peaks.

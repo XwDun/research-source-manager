@@ -1,0 +1,18 @@
+library/
+`-- Raman-X/
+    |-- 2023/
+    |   |-- analysis/
+    |   |   `-- Analysis Summary and Peak Fitting.txt
+    |   |-- protocol/
+    |   |   `-- Thin-film Sample Preparation Protocol.md
+    |   `-- report/
+    |       `-- Raman Spectroscopy Analysis Report.md
+    `-- 2024/
+        |-- data/
+        |   `-- Raw Raman Spectra 2024.csv
+        |-- figure/
+        |   `-- Figure Captions for Raman-X Report.txt
+        |-- notebook/
+        |   `-- 实验记录 Lab Notebook Excerpt.md
+        `-- report/
+            `-- Raman Spectroscopy Analysis Report.md

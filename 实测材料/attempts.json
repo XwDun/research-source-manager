@@ -1,0 +1,75 @@
+{
+  "note": "Playground attempt records queried via `playground status`; no credentials included.",
+  "attempts": [
+    {
+      "attempt_id": 163003,
+      "skill_version": "1.0.0",
+      "status": "scored",
+      "score": 57,
+      "outcome": "partial",
+      "execStatus": "completed",
+      "scoringState": {
+        "actionNeeded": false,
+        "displayScore": 57,
+        "overrideInEffect": false,
+        "provisionalScore": null,
+        "scoreIsFinal": true,
+        "scoreMax": 100,
+        "state": "final",
+        "workerStatus": null,
+        "zeroEvidence": {},
+        "zeroReason": null
+      },
+      "scorecard": {
+        "harbor_replay_executed": 1,
+        "harbor_reward": 0.57,
+        "harbor_score": 56.99999999999999,
+        "trace_score": null
+      },
+      "scoringDetails": {
+        "gradable": true,
+        "harbor_reward": 0.57,
+        "playground_score": 57,
+        "source": "harbor_worker",
+        "summary": "Received and graded in full. Partial credit — push your agent for a more complete, genuinely-derived solution.",
+        "total_score": 57,
+        "trace_factor": 1
+      },
+      "first_lines_of_execLog": null,
+      "createdAt": "2026-12-14T16:56:45+00:00",
+      "updatedAt": "2026-12-15T03:36:59+00:00"
+    },
+    {
+      "attempt_id": 167494,
+      "skill_version": "1.1.0",
+      "status": "pending_review",
+      "score": 0,
+      "outcome": null,
+      "execStatus": "failed",
+      "scoringState": {
+        "actionNeeded": null,
+        "displayScore": null,
+        "overrideInEffect": false,
+        "provisionalScore": null,
+        "scoreIsFinal": false,
+        "scoreMax": 100,
+        "state": "failed",
+        "workerStatus": null,
+        "zeroEvidence": {},
+        "zeroReason": null
+      },
+      "scorecard": {
+        "final_score": null,
+        "harbor_replay_executed": 1,
+        "harbor_reward": null,
+        "harbor_score": null,
+        "non_scored_subtype": "evaluation_error",
+        "score_is_final": false
+      },
+      "scoringDetails": null,
+      "first_lines_of_execLog": "[Harbor Verifier Failure]\n[verifier test-stdout]\nSTANDALONE_INGRESS {\"kind\": \"standalone_submission_ingress\", \"candidate_roots\": [\"[internal-path]\", \"[internal-path]\", \"/app/outputs\", \"/workspace/outputs\"], \"valid_roots\": [\"/app/submission\", \"[internal-path]\", \"[internal-path]\", \"/app/outputs\", \"/workspace/outputs\"], \"canonical_path\": \"/app/submission\", \"copied\": false, \"credential_values_omitted\": [redacted]], \"submission_sha256\": \"2c90bec8f6d09205e7cc4836c62d398f1aecdc37d0081c1b5cd0601aafe2c578\", \"files\": 41}\nStandalone evaluation failed: RuntimeError\n\n[verifier test-stderr]\n[harbor] verifie",
+      "createdAt": "2026-12-17T04:42:57+00:00",
+      "updatedAt": "2026-12-18T11:18:01+00:00"
+    }
+  ]
+}

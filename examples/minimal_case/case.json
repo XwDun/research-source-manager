@@ -1,0 +1,73 @@
+{
+  "case_id": "example-9doc-library-001",
+  "title": "SYNTHETIC EXAMPLE: 9-document research library repair (not an official case)",
+  "description": "Synthetic fixture used only to demonstrate the rsm skill interface and self-test it. It is not an official challenge case and contains no real research data.",
+  "input_roots": [
+    "./library",
+    "./metadata",
+    "./admin",
+    "./index",
+    "./trash"
+  ],
+  "rules": {
+    "directory_template": "{project}/{year}/{doc_type}",
+    "filename_template": "{safe_stem}{version_suffix}{ext}",
+    "retention": "5 years after project close (example)",
+    "access_scope": "internal team (example)"
+  },
+  "output_contract": {
+    "result_file": "/app/output/result.json",
+    "required_fields": [
+      "case_id",
+      "status",
+      "library",
+      "manifest",
+      "metadata",
+      "duplicates",
+      "versions",
+      "queries",
+      "recovery",
+      "index",
+      "issues",
+      "uncertainties",
+      "sources",
+      "changes",
+      "summary"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Which version of the Raman Spectroscopy Analysis Report is the latest and should be cited?"
+    },
+    {
+      "id": "Q2",
+      "question": "Which files are exact duplicates (identical content) of raman_report_v2.md?"
+    },
+    {
+      "id": "Q3",
+      "question": "Who are the authors of the Raman Spectroscopy Analysis Report and in which year was the latest version produced?"
+    },
+    {
+      "id": "Q4",
+      "question": "What is the SHA-256 hash of raw_spectra_2024.csv?"
+    },
+    {
+      "id": "Q5",
+      "question": "Which documents mention calibration standard SRM-2244?"
+    },
+    {
+      "id": "Q6",
+      "question": "Which index entries are missing or have a hash mismatch, and were they recovered?"
+    },
+    {
+      "id": "Q7",
+      "question": "What changed between version 1 and version 2 of the Raman report?"
+    },
+    {
+      "id": "Q8",
+      "type": "count",
+      "question": "How many logical documents are in this library?"
+    }
+  ]
+}

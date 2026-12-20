@@ -1,0 +1,35 @@
+{
+  "library_version": "draft-index-v0 (intentionally incomplete)",
+  "files": [
+    {
+      "path": "Raman-X/raman_report_v1.md",
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "size": 723
+    },
+    {
+      "path": "Raman-X/raman_report_v2.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "size": 902
+    },
+    {
+      "path": "Raman-X/raw_spectra_2024.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "size": 281
+    },
+    {
+      "path": "Raman-X/analysis_summary.txt",
+      "sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+      "size": 812
+    },
+    {
+      "path": "Raman-X/missing_report.md",
+      "sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+      "size": 1234
+    },
+    {
+      "path": "Raman-X/sample_prep_protocol.md",
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "size": 411
+    }
+  ]
+}

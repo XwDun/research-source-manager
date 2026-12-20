@@ -1,0 +1,481 @@
+[
+  {
+    "question_id": "Q1",
+    "question": "Which version of the Raman Spectroscopy Analysis Report is the latest and should be cited?",
+    "question_type": "latest",
+    "status": "answered",
+    "answer": "raman_report -> library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md (v2, latest)",
+    "answer_value": [
+      {
+        "doc_id": "raman_report",
+        "latest": {
+          "content_id": "c-7c35e2ce0de1",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+          "rel_path": "Raman-X/raman_report_v2.md",
+          "version_label": "v2",
+          "evidence": "explicit_is_latest_flag",
+          "organized_path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+          "organized_rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md"
+        },
+        "version_count": 2,
+        "order_basis": [
+          "explicit_supersedes_relations",
+          "version_label:v1<v2"
+        ],
+        "order_uncertain": false
+      }
+    ],
+    "confidence": "high",
+    "method": "deterministic",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "doc_id": "raman_report",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+        "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "version_label": "v2",
+        "snippet": "version chain: v1(8c266329), v2(7c35e2ce)",
+        "locator": "version_chain:raman_report",
+        "source": "versions"
+      },
+      {
+        "doc_id": "raman_report",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+        "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "version_label": "v2",
+        "snippet": "marked as latest version",
+        "locator": "versions[2]",
+        "source": "versions"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "question_id": "Q2",
+    "question": "Which files are exact duplicates (identical content) of raman_report_v2.md?",
+    "question_type": "duplicate",
+    "status": "answered",
+    "answer": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md (sha256 7c35e2ce0de1) is byte-identical to source copies: Raman-X/raman_report_v2 - Copy.md, Raman-X/raman_report_v2_copy.md — they map to the same organized file",
+    "answer_value": {
+      "content_id": "c-7c35e2ce0de1",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "organized_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "alias_copies": [
+        {
+          "source_path": "Raman-X/raman_report_v2 - Copy.md",
+          "organized_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "disposition": "duplicate_alias"
+        },
+        {
+          "source_path": "Raman-X/raman_report_v2_copy.md",
+          "organized_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+          "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+          "disposition": "duplicate_alias"
+        }
+      ]
+    },
+    "confidence": "high",
+    "method": "deterministic",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "doc_id": "raman_report",
+        "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\submission\\examples\\minimal_case\\library\\Raman-X\\raman_report_v2.md",
+        "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "snippet": "identical source copies: Raman-X/raman_report_v2 - Copy.md, Raman-X/raman_report_v2_copy.md",
+        "locator": "sha256 group 7c35e2ce0de1",
+        "source": "duplicates"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "question_id": "Q3",
+    "question": "Who are the authors of the Raman Spectroscopy Analysis Report and in which year was the latest version produced?",
+    "question_type": "author_year",
+    "status": "answered",
+    "answer": "raman_report authors: ['Li Wei', 'Zhang Min']; raman_report year: 2024",
+    "answer_value": [
+      {
+        "doc_id": "raman_report",
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ]
+      },
+      {
+        "doc_id": "raman_report",
+        "year": 2024
+      }
+    ],
+    "confidence": "high",
+    "method": "deterministic",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "doc_id": "raman_report",
+        "path": "metadata_catalog.csv",
+        "snippet": "authors = ['Li Wei', 'Zhang Min']",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "source": "catalog"
+      },
+      {
+        "doc_id": "raman_report",
+        "path": "metadata_catalog.csv",
+        "snippet": "year = 2024",
+        "locator": "row 2 (metadata_catalog.csv)",
+        "source": "catalog"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "question_id": "Q4",
+    "question": "What is the SHA-256 hash of raw_spectra_2024.csv?",
+    "question_type": "hash",
+    "status": "answered",
+    "answer": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv: 0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+    "answer_value": [
+      {
+        "doc_id": "raw_spectra_2024_trashed",
+        "rel_path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+        "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+        "version_label": "v1",
+        "is_latest": true
+      }
+    ],
+    "confidence": "high",
+    "method": "deterministic",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+        "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+        "snippet": "sha256 of library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+        "locator": "manifest",
+        "source": "inventory"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "question_id": "Q5",
+    "question": "Which documents mention calibration standard SRM-2244?",
+    "question_type": "mention",
+    "status": "answered",
+    "answer": "Documents matching the query terms (4): library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt [calibration, standard, SRM-2244]; library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md [calibration, standard, SRM-2244]; library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md [calibration, standard, SRM-2244]; library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md [SRM-2244]",
+    "answer_value": [
+      {
+        "doc_id": "RX-AN-002",
+        "rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+        "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+        "version_label": "v1.0",
+        "matched_terms": [
+          "calibration",
+          "standard",
+          "SRM-2244"
+        ],
+        "snippet": "...N-002 Doc Type: analysis Version: v1.0 Keywords: peak fitting, Lorentzian, calibration, SRM-2244 DOI: 10.5555/example.rx.2024.007 Summary Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration...",
+        "locator": "line 10, chars 228-239",
+        "source": "full_text_scan"
+      },
+      {
+        "doc_id": "raman_report",
+        "rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+        "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+        "version_label": "v1",
+        "matched_terms": [
+          "calibration",
+          "standard",
+          "SRM-2244"
+        ],
+        "snippet": "...Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser. Calibration standard SRM-2244 was used for wavenumber calibration. ## Findings Peak positions at 520 cm-1 and 960 cm-1 were observed in all samples. The film t...",
+        "locator": "line 19, chars 391-402",
+        "source": "full_text_scan"
+      },
+      {
+        "doc_id": "raman_report",
+        "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "version_label": "v2",
+        "matched_terms": [
+          "calibration",
+          "standard",
+          "SRM-2244"
+        ],
+        "snippet": "...Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser. Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration. ## Findings Peak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed...",
+        "locator": "line 19, chars 391-402",
+        "source": "full_text_scan"
+      },
+      {
+        "doc_id": "实验记录_labnotebook最终",
+        "rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+        "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+        "version_label": "final",
+        "matched_terms": [
+          "SRM-2244"
+        ],
+        "snippet": "...Project ID: RX-2023-014 Doc Type: notebook Version: final Keywords: 实验记录, SRM-2244, 拉曼 # 实验记录（节选） 2024-04-18: 使用 SRM-2244 校准 532 nm 激光光路，重复三次测量样品 RX-E 与 RX-F。 2024-04-19: 观察到 520 cm-1 与 960 cm-1 峰位稳定，强度波动小于 3%。",
+        "locator": "line 9, chars 170-178",
+        "source": "full_text_scan"
+      }
+    ],
+    "confidence": "high",
+    "method": "deterministic_full_text_scan",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "doc_id": "RX-AN-002",
+        "rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+        "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+        "version_label": "v1.0",
+        "matched_terms": [
+          "calibration",
+          "standard",
+          "SRM-2244"
+        ],
+        "snippet": "...N-002 Doc Type: analysis Version: v1.0 Keywords: peak fitting, Lorentzian, calibration, SRM-2244 DOI: 10.5555/example.rx.2024.007 Summary Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration...",
+        "locator": "line 10, chars 228-239",
+        "source": "full_text_scan"
+      },
+      {
+        "doc_id": "raman_report",
+        "rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+        "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+        "version_label": "v1",
+        "matched_terms": [
+          "calibration",
+          "standard",
+          "SRM-2244"
+        ],
+        "snippet": "...Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser. Calibration standard SRM-2244 was used for wavenumber calibration. ## Findings Peak positions at 520 cm-1 and 960 cm-1 were observed in all samples. The film t...",
+        "locator": "line 19, chars 391-402",
+        "source": "full_text_scan"
+      },
+      {
+        "doc_id": "raman_report",
+        "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "version_label": "v2",
+        "matched_terms": [
+          "calibration",
+          "standard",
+          "SRM-2244"
+        ],
+        "snippet": "...Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser. Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration. ## Findings Peak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed...",
+        "locator": "line 19, chars 391-402",
+        "source": "full_text_scan"
+      },
+      {
+        "doc_id": "实验记录_labnotebook最终",
+        "rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+        "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+        "version_label": "final",
+        "matched_terms": [
+          "SRM-2244"
+        ],
+        "snippet": "...Project ID: RX-2023-014 Doc Type: notebook Version: final Keywords: 实验记录, SRM-2244, 拉曼 # 实验记录（节选） 2024-04-18: 使用 SRM-2244 校准 532 nm 激光光路，重复三次测量样品 RX-E 与 RX-F。 2024-04-19: 观察到 520 cm-1 与 960 cm-1 峰位稳定，强度波动小于 3%。",
+        "locator": "line 9, chars 170-178",
+        "source": "full_text_scan"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "question_id": "Q6",
+    "question": "Which index entries are missing or have a hash mismatch, and were they recovered?",
+    "question_type": "missing",
+    "status": "answered",
+    "answer": "Index entries needing attention (3): e003 (Raman-X/raw_spectra_2024.csv): recovered from raw_spectra_2024_trashed.csv (verified); e004 (Raman-X/analysis_summary.txt): unresolved_hash_mismatch; e005 (Raman-X/missing_report.md): unresolved_missing",
+    "answer_value": {
+      "entries": [
+        {
+          "entry_id": "e003",
+          "expected_path": "Raman-X/raw_spectra_2024.csv",
+          "expected_sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+          "status": "missing",
+          "envelope": {
+            "resolution": "recovered",
+            "recovered_from": "raw_spectra_2024_trashed.csv",
+            "verified": true
+          }
+        },
+        {
+          "entry_id": "e004",
+          "expected_path": "Raman-X/analysis_summary.txt",
+          "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+          "status": "hash_mismatch",
+          "envelope": {
+            "resolution": "unresolved_hash_mismatch",
+            "actual_path": "Raman-X/analysis_summary.txt",
+            "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d"
+          }
+        },
+        {
+          "entry_id": "e005",
+          "expected_path": "Raman-X/missing_report.md",
+          "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+          "status": "missing",
+          "envelope": {
+            "resolution": "unresolved_missing"
+          }
+        }
+      ],
+      "skipped_or_quarantined": [],
+      "unresolved_missing": [
+        {
+          "entry_id": "e004",
+          "expected_path": "Raman-X/analysis_summary.txt",
+          "expected_sha256": "e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823",
+          "status": "hash_mismatch",
+          "matched_file_id": "f003",
+          "note": "expected sha256 e71e2dc078ba3f5d but found b12f4ca9a6022e5d"
+        },
+        {
+          "entry_id": "e005",
+          "expected_path": "Raman-X/missing_report.md",
+          "expected_sha256": "d0f60b96a7f685195114bb489e6039d888639a28fccddf43fc24bfe0186d98b9",
+          "status": "missing",
+          "matched_file_id": null,
+          "note": "no matching file in the main library"
+        }
+      ]
+    },
+    "confidence": "high",
+    "method": "deterministic",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "snippet": "[{\"entry_id\": \"e003\", \"expected_path\": \"Raman-X/raw_spectra_2024.csv\", \"expected_sha256\": \"0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2\", \"status\": \"missing\", \"envelope\": {\"resolution\": \"recovered\", \"recovered_from\": \"raw_spectra_2024_trashed.csv\", \"verified\": true}}, {\"entry_id\": \"e004\", \"expected_path\": \"Raman-X/analysis_summary.txt\", \"expected_sha256\": \"e71e2dc078ba3f5ddcb83e9c06ae36f1500ac9574519df686dad351749fb9823\", \"status\": \"hash_mismatch\", \"envelope\": {\"resolution\": ",
+        "locator": "index.comparisons",
+        "source": "index"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "question_id": "Q7",
+    "question": "What changed between version 1 and version 2 of the Raman report?",
+    "question_type": "diff",
+    "status": "answered",
+    "answer": "v1 -> v2: +16/-11 lines, similarity 0.740, size delta +179 bytes. Added/updated (extract): year: 2024 | date: 2024-05-12 | version: v2 | doi: 10.5555/example.rx.2024.002 | # Raman Spectroscopy Analysis Report (v2). Removed/replaced (extract): year: 2023 | date: 2023-11-20 | version: v1 | doi: 10.5555/example.rx.2023.001 | # Raman Spectroscopy Analysis Report (v1)",
+    "answer_value": [
+      {
+        "doc_id": "raman_report",
+        "from_content_id": "c-8c266329d297",
+        "to_content_id": "c-7c35e2ce0de1",
+        "from_version_label": "v1",
+        "to_version_label": "v2",
+        "from_sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+        "to_sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "size_delta": 179,
+        "diff_type": "text",
+        "lines_added": 16,
+        "lines_removed": 11,
+        "similarity": 0.7397,
+        "diff_lines": [
+          "--- older",
+          "+++ newer",
+          "@@ -3,4 +3,4 @@",
+          " authors: [Li Wei, Zhang Min]",
+          "-year: 2023",
+          "-date: 2023-11-20",
+          "+year: 2024",
+          "+date: 2024-05-12",
+          " project: Raman-X",
+          "@@ -8,8 +8,8 @@",
+          " doc_type: report",
+          "-version: v1",
+          "+version: v2",
+          " tags: [raman, spectroscopy, thin-film]",
+          "-doi: 10.5555/example.rx.2023.001",
+          "+doi: 10.5555/example.rx.2024.002",
+          " ---",
+          " ",
+          "-# Raman Spectroscopy Analysis Report (v1)",
+          "+# Raman Spectroscopy Analysis Report (v2)",
+          " ",
+          "@@ -17,4 +17,4 @@",
+          " ",
+          "-We measured Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser.",
+          "-Calibration standard SRM-2244 was used for wavenumber calibration.",
+          "+We measured Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser.",
+          "+Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration.",
+          " ",
+          "@@ -22,7 +22,12 @@",
+          " ",
+          "-Peak positions at 520 cm-1 and 960 cm-1 were observed in all samples.",
+          "-The film thickness estimate derived from the intensity ratio is 42 +/- 8 nm.",
+          "+Peak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed in all samples.",
+          "+The film thickness estimate derived from the intensity ratio is 55 +/- 6 nm.",
+          " ",
+          "-## Limitations",
+          "+## Response to review",
+          " ",
+          "-Only four samples were measured; no temperature-dependent measurements were performed.",
+          "+Two additional samples (RX-E, RX-F) were added and the peak fitting was repeated with",
+          "+Lorentzian profiles. Residuals are below 2 percent for all fitted peaks.",
+          "+",
+          "+## Data availability",
+          "+",
+          "+Raw spectra are available in raw_spectra_2024.csv."
+        ],
+        "diff_truncated": false,
+        "chars_older": 723,
+        "chars_newer": 902,
+        "content_identical_after_whitespace_normalization": false,
+        "changed": true
+      }
+    ],
+    "confidence": "medium",
+    "method": "diff_extractive",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "doc_id": "raman_report",
+        "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+        "snippet": "--- older | +++ newer | @@ -3,4 +3,4 @@ |  authors: [Li Wei, Zhang Min] | -year: 2023 | -date: 2023-11-20 | +year: 2024 | +date: 2024-05-12 |  project: Raman-X | @@ -8,8 +8,8 @@ |  doc_type: report | -version: v1 | +version: v2 |  tags: [raman, spectroscopy, thin-film] | -doi: 10.5555/example.rx.2023.001 | +doi: 10.5555/example.rx.2024.002 |  --- |   | -# Raman Spectroscopy Analysis Report (v1) | +# Raman Spectroscopy Analysis Report (v2) |   | @@ -17,4 +17,4 @@ |   | -We measured Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser. | -Calibration standard SRM-2244 was used for wavenumber calibration. | +We measured Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser. | +Calibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration. |   | @@ -22,7 +22,12 @@ |  ",
+        "locator": "diff 8c266329->7c35e2ce",
+        "source": "version_diff"
+      }
+    ],
+    "notes": [
+      "Extractive summary generated from the unified diff lines; refine with set-answer if a prose synthesis is desired."
+    ]
+  },
+  {
+    "question_id": "Q8",
+    "question": "How many logical documents are in this library?",
+    "question_type": "count",
+    "status": "answered",
+    "answer": "logical documents: 6 (breakdown: {\"input_files\": 12, \"unique_contents\": 10, \"logical_documents\": 6, \"total_versions\": 7, \"duplicate_alias_files\": 2, \"placed_files\": 7})",
+    "answer_value": {
+      "count": 6,
+      "label": "logical documents",
+      "breakdown": {
+        "input_files": 12,
+        "unique_contents": 10,
+        "logical_documents": 6,
+        "total_versions": 7,
+        "duplicate_alias_files": 2,
+        "placed_files": 7
+      }
+    },
+    "confidence": "high",
+    "method": "deterministic",
+    "needs_agent_synthesis": false,
+    "evidence": [
+      {
+        "snippet": "stats: logical documents = 6",
+        "locator": "result.stats",
+        "source": "stats"
+      }
+    ],
+    "notes": []
+  }
+]

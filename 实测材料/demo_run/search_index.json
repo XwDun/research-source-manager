@@ -1,0 +1,2132 @@
+{
+  "version": "rsm-search/1.0",
+  "built_at": "2026-12-17T04:42:07Z",
+  "doc_count": 7,
+  "avgdl": 78.71428571428571,
+  "doc_len": [
+    75,
+    95,
+    115,
+    64,
+    53,
+    98,
+    51
+  ],
+  "docs": [
+    {
+      "doc_index": 0,
+      "doc_key": "c-b12f4ca9a602",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\analysis\\Analysis Summary and Peak Fitting.txt",
+      "rel_path": "library/Raman-X/2023/analysis/Analysis Summary and Peak Fitting.txt",
+      "sha256": "b12f4ca9a6022e5dfd47e2bce9944b43315c1388b0b6887c93c7a2acb288451a",
+      "doc_id": "RX-AN-002",
+      "title": "Analysis Summary and Peak Fitting",
+      "version_label": "v1.0",
+      "is_latest": true,
+      "fields": {
+        "title": "Analysis Summary and Peak Fitting",
+        "authors": [
+          "Li Wei",
+          "Chen Hao"
+        ],
+        "year": 2023,
+        "doi": "10.5555/example.rx.2024.007",
+        "project_id": "RX-2023-014",
+        "project": "Raman-X",
+        "tags": [
+          "peak fitting",
+          "Lorentzian",
+          "calibration",
+          "SRM-2244"
+        ],
+        "version_label": "v1.0",
+        "doc_type": "analysis",
+        "doc_id": "RX-AN-002",
+        "language": "en",
+        "abstract": "Lorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F. The calibration standard SRM-2244 was used as a reference for the 520 cm-1 peak. Residuals are below 2% for all fitted peaks.",
+        "notes": "catalog year intentionally conflicts with document content (2024) to demonstrate conflict handling"
+      },
+      "text_len": 500,
+      "text_preview": "Title: Analysis Summary and Peak Fitting\nAuthors: Li Wei; Chen Hao\nYear: 2024\nDate: 2024-05-20\nProject: Raman-X\nProject ID: RX-2023-014\nDocument ID: RX-AN-002\nDoc Type: analysis\nVersion: v1.0\nKeywords: peak fitting, Lorentzian, calibration, SRM-2244\nDOI: 10.5555/example.rx.2024.007\n\nSummary\nLorentzian peak fitting was applied to the Raman spectra of samples RX-A to RX-F.\nThe calibration standard SRM-2244 was used as a reference for the 520 cm-1 peak.\nResiduals are below 2% for all fitted peaks.\n"
+    },
+    {
+      "doc_index": 1,
+      "doc_key": "c-8c266329d297",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\report\\Raman Spectroscopy Analysis Report.md",
+      "rel_path": "library/Raman-X/2023/report/Raman Spectroscopy Analysis Report.md",
+      "sha256": "8c266329d297529217e92a101ca0179f67139a93bc0c5b73fe198de05ff5e1b0",
+      "doc_id": "raman_report",
+      "title": "Raman Spectroscopy Analysis Report",
+      "version_label": "v1",
+      "is_latest": false,
+      "fields": {
+        "version_label": "v1",
+        "doc_type": "report",
+        "title": "Raman Spectroscopy Analysis Report",
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ],
+        "year": 2023,
+        "date": "2023-11-20",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "tags": [
+          "raman",
+          "spectroscopy",
+          "thin-film"
+        ],
+        "doi": "10.5555/example.rx.2023.001",
+        "language": "en",
+        "notes": "first version",
+        "status": "obsolete",
+        "is_latest": false
+      },
+      "text_len": 723,
+      "text_preview": "---\ntitle: Raman Spectroscopy Analysis Report\nauthors: [Li Wei, Zhang Min]\nyear: 2023\ndate: 2023-11-20\nproject: Raman-X\nproject_id: RX-2023-014\ndoc_type: report\nversion: v1\ntags: [raman, spectroscopy, thin-film]\ndoi: 10.5555/example.rx.2023.001\n---\n\n# Raman Spectroscopy Analysis Report (v1)\n\n## Summary\n\nWe measured Raman spectra of the thin-film samples RX-A to RX-D using a 532 nm laser.\nCalibration standard SRM-2244 was used for wavenumber calibration.\n\n## Findings\n\nPeak positions at 520 cm-1 and 960 cm-1 were observed in all samples.\nThe film thickness estimate derived from the intensity ratio is 42 +/- 8 nm.\n\n## Limitations\n\nOnly four samples were measured; no temperature-dependent measurements were performed.\n"
+    },
+    {
+      "doc_index": 2,
+      "doc_key": "c-7c35e2ce0de1",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\report\\Raman Spectroscopy Analysis Report.md",
+      "rel_path": "library/Raman-X/2024/report/Raman Spectroscopy Analysis Report.md",
+      "sha256": "7c35e2ce0de102983397e4ff30213a2c8334bbf341c030cae6ad9c7dbd379b4c",
+      "doc_id": "raman_report",
+      "title": "Raman Spectroscopy Analysis Report",
+      "version_label": "v2",
+      "is_latest": true,
+      "fields": {
+        "version_label": "v2",
+        "doc_type": "report",
+        "title": "Raman Spectroscopy Analysis Report",
+        "authors": [
+          "Li Wei",
+          "Zhang Min"
+        ],
+        "year": 2024,
+        "date": "2024-05-12",
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "tags": [
+          "raman",
+          "spectroscopy",
+          "thin-film"
+        ],
+        "doi": "10.5555/example.rx.2024.002",
+        "language": "en",
+        "notes": "revised edition",
+        "version_number": 2.0,
+        "is_latest": true,
+        "copy_marker": true
+      },
+      "text_len": 902,
+      "text_preview": "---\ntitle: Raman Spectroscopy Analysis Report\nauthors: [Li Wei, Zhang Min]\nyear: 2024\ndate: 2024-05-12\nproject: Raman-X\nproject_id: RX-2023-014\ndoc_type: report\nversion: v2\ntags: [raman, spectroscopy, thin-film]\ndoi: 10.5555/example.rx.2024.002\n---\n\n# Raman Spectroscopy Analysis Report (v2)\n\n## Summary\n\nWe measured Raman spectra of the thin-film samples RX-A to RX-F using a 532 nm laser.\nCalibration standards SRM-2244 and SRM-2245 were used for wavenumber calibration.\n\n## Findings\n\nPeak positions at 520 cm-1, 960 cm-1 and 1080 cm-1 were observed in all samples.\nThe film thickness estimate derived from the intensity ratio is 55 +/- 6 nm.\n\n## Response to review\n\nTwo additional samples (RX-E, RX-F) were added and the peak fitting was repeated with\nLorentzian profiles. Residuals are below 2 percent for all fitted peaks.\n\n## Data availability\n\nRaw spectra are available in raw_spectra_2024.csv.\n"
+    },
+    {
+      "doc_index": 3,
+      "doc_key": "c-99e75072a4b9",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2023\\protocol\\Thin-film Sample Preparation Protocol.md",
+      "rel_path": "library/Raman-X/2023/protocol/Thin-film Sample Preparation Protocol.md",
+      "sha256": "99e75072a4b9316e83085196312e34ba408f9007dad8b94285b1e06a29b8c87f",
+      "doc_id": "sample_prep_protocol",
+      "title": "Thin-film Sample Preparation Protocol",
+      "version_label": "v1",
+      "is_latest": true,
+      "fields": {
+        "doc_type": "protocol",
+        "title": "Thin-film Sample Preparation Protocol",
+        "authors": [
+          "Zhang Min"
+        ],
+        "year": 2023,
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "version_label": "v1",
+        "tags": [
+          "protocol",
+          "spin-coating"
+        ],
+        "language": "en",
+        "is_latest": true
+      },
+      "text_len": 411,
+      "text_preview": "---\ntitle: Thin-film Sample Preparation Protocol\nauthors: [Zhang Min]\nyear: 2023\nproject: Raman-X\nproject_id: RX-2023-014\ndoc_type: protocol\nversion: v1\ntags: [protocol, spin-coating]\n---\n\n# Thin-film Sample Preparation Protocol\n\n1. Clean silicon substrates with acetone and isopropanol.\n2. Spin-coat the precursor at 3000 rpm for 30 s.\n3. Anneal at 450 C for 20 min in air.\n4. Label samples RX-A through RX-F.\n"
+    },
+    {
+      "doc_index": 4,
+      "doc_key": "c-6c833e061852",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\figure\\Figure Captions for Raman-X Report.txt",
+      "rel_path": "library/Raman-X/2024/figure/Figure Captions for Raman-X Report.txt",
+      "sha256": "6c833e06185222065c7d529b6ef8ad2007fa4c8815cb314f9e59a5d8800d73bb",
+      "doc_id": "图注_figurecaptions",
+      "title": "Figure Captions for Raman-X Report",
+      "version_label": "v1",
+      "is_latest": true,
+      "fields": {
+        "version_label": "v1",
+        "title": "Figure Captions for Raman-X Report",
+        "authors": [
+          "Li Wei"
+        ],
+        "year": 2024,
+        "project_id": "RX-2023-014",
+        "project": "Raman-X",
+        "doc_type": "figure",
+        "language": "en"
+      },
+      "text_len": 331,
+      "text_preview": "Title: Figure Captions for Raman-X Report\nAuthors: Li Wei\nYear: 2024\nProject: Raman-X\nProject ID: RX-2023-014\nDoc Type: figure\nVersion: v1\n\nFigure 1. Raman spectra of samples RX-A to RX-F (raw data: raw_spectra_2024.csv).\nFigure 2. Lorentzian peak fits for the 520 cm-1 peak.\nFigure 3. Film thickness versus annealing temperature.\n"
+    },
+    {
+      "doc_index": 5,
+      "doc_key": "c-68ca85a6ba80",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\notebook\\实验记录 Lab Notebook Excerpt.md",
+      "rel_path": "library/Raman-X/2024/notebook/实验记录 Lab Notebook Excerpt.md",
+      "sha256": "68ca85a6ba8012a92f40ee2c2fa26d7bb1ef7d34ee6bb9a6a2bb4751f35b069f",
+      "doc_id": "实验记录_labnotebook最终",
+      "title": "实验记录 Lab Notebook Excerpt",
+      "version_label": "final",
+      "is_latest": true,
+      "fields": {
+        "title": "实验记录 Lab Notebook Excerpt",
+        "authors": [
+          "Chen Hao"
+        ],
+        "year": 2024,
+        "project_id": "RX-2023-014",
+        "project": "Raman-X",
+        "tags": [
+          "实验记录",
+          "SRM-2244",
+          "拉曼"
+        ],
+        "version_label": "final",
+        "doc_type": "notebook",
+        "language": "en"
+      },
+      "text_len": 309,
+      "text_preview": "Title: 实验记录 Lab Notebook Excerpt\nAuthors: Chen Hao\nYear: 2024\nDate: 2024-04-18\nProject: Raman-X\nProject ID: RX-2023-014\nDoc Type: notebook\nVersion: final\nKeywords: 实验记录, SRM-2244, 拉曼\n\n# 实验记录（节选）\n\n2024-04-18: 使用 SRM-2244 校准 532 nm 激光光路，重复三次测量样品 RX-E 与 RX-F。\n2024-04-19: 观察到 520 cm-1 与 960 cm-1 峰位稳定，强度波动小于 3%。\n"
+    },
+    {
+      "doc_index": 6,
+      "doc_key": "c-0e3807924864",
+      "path": "C:\\Users\\phrixa\\Desktop\\第六期\\科研1\\work\\demo_out\\library\\Raman-X\\2024\\data\\Raw Raman Spectra 2024.csv",
+      "rel_path": "library/Raman-X/2024/data/Raw Raman Spectra 2024.csv",
+      "sha256": "0e38079248645f8765cb9e1cde59565d81f79ea9e4d8a9a6254ff7d08d909fc2",
+      "doc_id": "raw_spectra_2024_trashed",
+      "title": "Raw Raman Spectra 2024",
+      "version_label": "v1",
+      "is_latest": true,
+      "fields": {
+        "year_from_filename": 2024,
+        "year": 2024,
+        "language": "en",
+        "title": "Raw Raman Spectra 2024",
+        "authors": [
+          "Li Wei"
+        ],
+        "project": "Raman-X",
+        "project_id": "RX-2023-014",
+        "doc_type": "data",
+        "version_label": "v1",
+        "tags": [
+          "raw data",
+          "spectra"
+        ],
+        "notes": "532 nm excitation"
+      },
+      "text_len": 281,
+      "text_preview": "wavenumber_cm-1,intensity_counts,run_id,date\n400,1205,RX-01,2024-03-02\n500,1904,RX-01,2024-03-02\n520,8521,RX-01,2024-03-02\n960,3310,RX-01,2024-03-02\n1080,1477,RX-01,2024-03-02\n400,1198,RX-02,2024-03-02\n520,8410,RX-02,2024-03-02\n960,3290,RX-02,2024-03-02\n1080,1502,RX-02,2024-03-02\n"
+    }
+  ],
+  "postings": {
+    "analysis": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "summary": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "peak": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "fitting": [
+      [
+        0,
+        6
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "title": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "authors": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "li": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "wei": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "chen": [
+      [
+        0,
+        2
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "hao": [
+      [
+        0,
+        2
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "year": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "2024": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "date": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "2024-05-20": [
+      [
+        0,
+        1
+      ]
+    ],
+    "project": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "raman-x": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "id": [
+      [
+        0,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "rx-2023-014": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "rx-an-002": [
+      [
+        0,
+        2
+      ]
+    ],
+    "doc": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "type": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "version": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "v1.0": [
+      [
+        0,
+        2
+      ]
+    ],
+    "keywords": [
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "lorentzian": [
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "calibration": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "srm-2244": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "doi": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "10.5555": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "example.rx.2024.007": [
+      [
+        0,
+        1
+      ]
+    ],
+    "applied": [
+      [
+        0,
+        1
+      ]
+    ],
+    "raman": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "spectra": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "samples": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "rx-a": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "rx-f": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "standard": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "used": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "as": [
+      [
+        0,
+        1
+      ]
+    ],
+    "reference": [
+      [
+        0,
+        1
+      ]
+    ],
+    "520": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "cm-1": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "residuals": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "below": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "2": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "fitted": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "peaks": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "spectroscopy": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    "report": [
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "zhang": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "min": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "2023": [
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "2023-11-20": [
+      [
+        1,
+        1
+      ]
+    ],
+    "project_id": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "doc_type": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "v1": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "tags": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "thin-film": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "example.rx.2023.001": [
+      [
+        1,
+        1
+      ]
+    ],
+    "we": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "measured": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "rx-d": [
+      [
+        1,
+        1
+      ]
+    ],
+    "using": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "532": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "nm": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "laser": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "wavenumber": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "findings": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "positions": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "at": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "960": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "observed": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "film": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thickness": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "estimate": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "derived": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "from": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "intensity": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "ratio": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "42": [
+      [
+        1,
+        1
+      ]
+    ],
+    "8": [
+      [
+        1,
+        1
+      ]
+    ],
+    "limitations": [
+      [
+        1,
+        1
+      ]
+    ],
+    "only": [
+      [
+        1,
+        1
+      ]
+    ],
+    "four": [
+      [
+        1,
+        1
+      ]
+    ],
+    "no": [
+      [
+        1,
+        1
+      ]
+    ],
+    "temperature-dependent": [
+      [
+        1,
+        1
+      ]
+    ],
+    "measurements": [
+      [
+        1,
+        1
+      ]
+    ],
+    "performed": [
+      [
+        1,
+        1
+      ]
+    ],
+    "2024-05-12": [
+      [
+        2,
+        1
+      ]
+    ],
+    "v2": [
+      [
+        2,
+        3
+      ]
+    ],
+    "example.rx.2024.002": [
+      [
+        2,
+        1
+      ]
+    ],
+    "standards": [
+      [
+        2,
+        1
+      ]
+    ],
+    "srm-2245": [
+      [
+        2,
+        1
+      ]
+    ],
+    "1080": [
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "55": [
+      [
+        2,
+        1
+      ]
+    ],
+    "6": [
+      [
+        2,
+        1
+      ]
+    ],
+    "response": [
+      [
+        2,
+        1
+      ]
+    ],
+    "review": [
+      [
+        2,
+        1
+      ]
+    ],
+    "two": [
+      [
+        2,
+        1
+      ]
+    ],
+    "additional": [
+      [
+        2,
+        1
+      ]
+    ],
+    "rx-e": [
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "added": [
+      [
+        2,
+        1
+      ]
+    ],
+    "repeated": [
+      [
+        2,
+        1
+      ]
+    ],
+    "with": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "profiles": [
+      [
+        2,
+        1
+      ]
+    ],
+    "percent": [
+      [
+        2,
+        1
+      ]
+    ],
+    "data": [
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "availability": [
+      [
+        2,
+        1
+      ]
+    ],
+    "raw": [
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "available": [
+      [
+        2,
+        1
+      ]
+    ],
+    "raw_spectra_2024.csv": [
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "sample": [
+      [
+        3,
+        4
+      ]
+    ],
+    "preparation": [
+      [
+        3,
+        4
+      ]
+    ],
+    "protocol": [
+      [
+        3,
+        7
+      ]
+    ],
+    "spin-coating": [
+      [
+        3,
+        2
+      ]
+    ],
+    "1": [
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "clean": [
+      [
+        3,
+        1
+      ]
+    ],
+    "silicon": [
+      [
+        3,
+        1
+      ]
+    ],
+    "substrates": [
+      [
+        3,
+        1
+      ]
+    ],
+    "acetone": [
+      [
+        3,
+        1
+      ]
+    ],
+    "isopropanol": [
+      [
+        3,
+        1
+      ]
+    ],
+    "spin-coat": [
+      [
+        3,
+        1
+      ]
+    ],
+    "precursor": [
+      [
+        3,
+        1
+      ]
+    ],
+    "3000": [
+      [
+        3,
+        1
+      ]
+    ],
+    "rpm": [
+      [
+        3,
+        1
+      ]
+    ],
+    "30": [
+      [
+        3,
+        1
+      ]
+    ],
+    "s": [
+      [
+        3,
+        1
+      ]
+    ],
+    "3": [
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "anneal": [
+      [
+        3,
+        1
+      ]
+    ],
+    "450": [
+      [
+        3,
+        1
+      ]
+    ],
+    "c": [
+      [
+        3,
+        1
+      ]
+    ],
+    "20": [
+      [
+        3,
+        1
+      ]
+    ],
+    "air": [
+      [
+        3,
+        1
+      ]
+    ],
+    "4": [
+      [
+        3,
+        1
+      ]
+    ],
+    "label": [
+      [
+        3,
+        1
+      ]
+    ],
+    "through": [
+      [
+        3,
+        1
+      ]
+    ],
+    "figure": [
+      [
+        4,
+        7
+      ]
+    ],
+    "captions": [
+      [
+        4,
+        3
+      ]
+    ],
+    "fits": [
+      [
+        4,
+        1
+      ]
+    ],
+    "versus": [
+      [
+        4,
+        1
+      ]
+    ],
+    "annealing": [
+      [
+        4,
+        1
+      ]
+    ],
+    "temperature": [
+      [
+        4,
+        1
+      ]
+    ],
+    "lab": [
+      [
+        5,
+        3
+      ]
+    ],
+    "notebook": [
+      [
+        5,
+        4
+      ]
+    ],
+    "excerpt": [
+      [
+        5,
+        3
+      ]
+    ],
+    "2024-04-18": [
+      [
+        5,
+        2
+      ]
+    ],
+    "final": [
+      [
+        5,
+        2
+      ]
+    ],
+    "2024-04-19": [
+      [
+        5,
+        1
+      ]
+    ],
+    "实验": [
+      [
+        5,
+        6
+      ]
+    ],
+    "验记": [
+      [
+        5,
+        6
+      ]
+    ],
+    "记录": [
+      [
+        5,
+        6
+      ]
+    ],
+    "实验记录": [
+      [
+        5,
+        6
+      ]
+    ],
+    "拉曼": [
+      [
+        5,
+        4
+      ]
+    ],
+    "节选": [
+      [
+        5,
+        2
+      ]
+    ],
+    "使用": [
+      [
+        5,
+        2
+      ]
+    ],
+    "校准": [
+      [
+        5,
+        2
+      ]
+    ],
+    "激光": [
+      [
+        5,
+        1
+      ]
+    ],
+    "光光": [
+      [
+        5,
+        1
+      ]
+    ],
+    "光路": [
+      [
+        5,
+        1
+      ]
+    ],
+    "激光光路": [
+      [
+        5,
+        1
+      ]
+    ],
+    "重复": [
+      [
+        5,
+        1
+      ]
+    ],
+    "复三": [
+      [
+        5,
+        1
+      ]
+    ],
+    "三次": [
+      [
+        5,
+        1
+      ]
+    ],
+    "次测": [
+      [
+        5,
+        1
+      ]
+    ],
+    "测量": [
+      [
+        5,
+        1
+      ]
+    ],
+    "量样": [
+      [
+        5,
+        1
+      ]
+    ],
+    "样品": [
+      [
+        5,
+        1
+      ]
+    ],
+    "重复三次测量样品": [
+      [
+        5,
+        1
+      ]
+    ],
+    "观察": [
+      [
+        5,
+        1
+      ]
+    ],
+    "察到": [
+      [
+        5,
+        1
+      ]
+    ],
+    "观察到": [
+      [
+        5,
+        1
+      ]
+    ],
+    "峰位": [
+      [
+        5,
+        1
+      ]
+    ],
+    "位稳": [
+      [
+        5,
+        1
+      ]
+    ],
+    "稳定": [
+      [
+        5,
+        1
+      ]
+    ],
+    "峰位稳定": [
+      [
+        5,
+        1
+      ]
+    ],
+    "强度": [
+      [
+        5,
+        1
+      ]
+    ],
+    "度波": [
+      [
+        5,
+        1
+      ]
+    ],
+    "波动": [
+      [
+        5,
+        1
+      ]
+    ],
+    "动小": [
+      [
+        5,
+        1
+      ]
+    ],
+    "小于": [
+      [
+        5,
+        1
+      ]
+    ],
+    "强度波动小于": [
+      [
+        5,
+        1
+      ]
+    ],
+    "wavenumber_cm-1": [
+      [
+        6,
+        1
+      ]
+    ],
+    "intensity_counts": [
+      [
+        6,
+        1
+      ]
+    ],
+    "run_id": [
+      [
+        6,
+        1
+      ]
+    ],
+    "400": [
+      [
+        6,
+        2
+      ]
+    ],
+    "1205": [
+      [
+        6,
+        1
+      ]
+    ],
+    "rx-01": [
+      [
+        6,
+        5
+      ]
+    ],
+    "2024-03-02": [
+      [
+        6,
+        9
+      ]
+    ],
+    "500": [
+      [
+        6,
+        1
+      ]
+    ],
+    "1904": [
+      [
+        6,
+        1
+      ]
+    ],
+    "8521": [
+      [
+        6,
+        1
+      ]
+    ],
+    "3310": [
+      [
+        6,
+        1
+      ]
+    ],
+    "1477": [
+      [
+        6,
+        1
+      ]
+    ],
+    "1198": [
+      [
+        6,
+        1
+      ]
+    ],
+    "rx-02": [
+      [
+        6,
+        4
+      ]
+    ],
+    "8410": [
+      [
+        6,
+        1
+      ]
+    ],
+    "3290": [
+      [
+        6,
+        1
+      ]
+    ],
+    "1502": [
+      [
+        6,
+        1
+      ]
+    ]
+  }
+}
